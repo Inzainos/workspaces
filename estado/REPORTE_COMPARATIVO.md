@@ -1,14 +1,14 @@
-# 🔄 Comparativo diario — 2026-11-29 vs 2026-11-28
-*Corte 00:48 hora MX*
+# 🔄 Comparativo diario — 2026-11-30 vs 2026-11-29
+*Corte 01:31 hora MX*
 
 | Métrica | Hoy | Ayer | Cambio |
 |---|---:|---:|---:|
-| Fantasma medio | 15.6 | 14.8 | ▲ +0.8 |
-| Fantasma máx | 15.6 | 21.4 | ▼ -5.8 |
-| Ciclos corridos | 1 | 4 | ▼ -3 |
-| Breaches del Muro | 0 | 0 | ＝ +0 |
+| Fantasma medio | 10.0 | 14.3 | ▼ -4.3 |
+| Fantasma máx | 10.0 | 16.2 | ▼ -6.3 |
+| Ciclos corridos | 1 | 3 | ▼ -2 |
+| Breaches del Muro | 1 | 0 | ▲ +1 |
 | Asertividad viva (resuelta en el día) | — | — | — |
-| Patrones cimáticos (total / nuevos 24h) | 2840 | — | +11 |
+| Patrones cimáticos (total / nuevos 24h) | 2851 | — | +11 |
 
 ## ✅ Aciertos — Últimas 24 horas
 
