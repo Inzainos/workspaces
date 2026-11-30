@@ -1,16 +1,16 @@
 # 🗓️ Reporte mensual — Sentinel Omega
-*Generado 2026-10-31 15:46 hora MX — ventana 31 días*
+*Generado 2026-11-29 18:34 hora MX — ventana 31 días*
 
 ## Resumen
-- Ciclos corridos: **296**
-- Fantasma medio del periodo: **10.9**
-- Fantasma máximo: **41.8**
-- Breaches del Muro: **89**
-- Asertividad viva del periodo: **2%** (n=1968 resueltas)
+- Ciclos corridos: **104**
+- Fantasma medio del periodo: **10.3**
+- Fantasma máximo: **21.4**
+- Breaches del Muro: **14**
+- Asertividad viva del periodo: **6%** (n=592 resueltas)
 
 ## Cimática
-- Patrones `general`: 646 (frecuencia máx 10)
-- Patrones `nodo`: 1883 (frecuencia máx 15)
+- Patrones `general`: 727 (frecuencia máx 10)
+- Patrones `nodo`: 2121 (frecuencia máx 15)
 
 | Patrón | Ámbito | Evento asociado | Frecuencia |
 |---|---|---|---:|
@@ -29,11 +29,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Aciertos** | 8563 |
-| **Fallos** | 33005 |
+| **Aciertos** | 2595 |
+| **Fallos** | 10597 |
 | **Falsos positivos** | 0 |
-| **Tasa de acierto** | 20.6% `▓▓░░░░░░░░░░` |
-| **Total predicciones** | 41568 |
+| **Tasa de acierto** | 19.7% `▓▓░░░░░░░░░░` |
+| **Total predicciones** | 13192 |
 
 ![Distribución de veredictos](graficas/aciertos_31d_pastel.png)
 
@@ -41,14 +41,14 @@
 
 | Bot | Aciertos | Tasa | Confianza | Ventana declarada |
 |-----|----------|------|-----------|--------------------|
-| omega | 2542/6846 | 37% `▓▓▓░░░░░` | 0.39 | 7.6h |
-| beta1 | 2040/6846 | 30% `▓▓░░░░░░` | 0.31 | 7.6h |
-| padre | 1423/6846 | 21% `▓▓░░░░░░` | 0.21 | 7.6h |
-| alfa1 | 1355/6846 | 20% `▓▓░░░░░░` | 0.21 | 7.6h |
-| delta | 813/6846 | 12% `▓░░░░░░░` | 0.13 | 7.6h |
-| beta2 | 362/6846 | 5% `░░░░░░░░` | 0.05 | 7.6h |
-| jupiter | 26/246 | 11% `▓░░░░░░░` | 0.22 | 210.9h |
-| alfa2 | 2/246 | 1% `░░░░░░░░` | 0.30 | 210.9h |
+| omega | 766/2174 | 35% `▓▓▓░░░░░` | 0.37 | 7.8h |
+| beta1 | 618/2174 | 28% `▓▓░░░░░░` | 0.29 | 7.8h |
+| padre | 462/2174 | 21% `▓▓░░░░░░` | 0.22 | 7.8h |
+| alfa1 | 429/2174 | 20% `▓▓░░░░░░` | 0.21 | 7.8h |
+| delta | 248/2174 | 11% `▓░░░░░░░` | 0.12 | 7.8h |
+| beta2 | 63/2174 | 3% `░░░░░░░░` | 0.03 | 7.8h |
+| jupiter | 8/74 | 11% `▓░░░░░░░` | 0.21 | 229.2h |
+| alfa2 | 1/74 | 1% `░░░░░░░░` | 0.30 | 229.2h |
 
 ![Desempeño por bot](graficas/aciertos_31d_barras.png)
 
