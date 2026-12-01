@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-11-30 21:03 UTC (15:03 UTC-6)
+**Generado:** 2026-12-01 08:37 UTC (02:37 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -36,9 +36,9 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 9.2 | 10.9 | 10.4 | 21.4 | P52 |
+| Fantasma | 9.2 | 11.1 | 10.4 | 21.4 | P53 |
 | Muro de los 5 | 3 | 1.7 | 1.9 | 3 | P100 |
-| Silent Trigger | activo | 63% ciclos | 73% ciclos | — | — |
+| Silent Trigger | activo | 61% ciclos | 73% ciclos | — | — |
 | Asertividad viva | 23% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
@@ -337,11 +337,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Aciertos** | 2598 |
-| **Fallos** | 10562 |
+| **Aciertos** | 2596 |
+| **Fallos** | 10548 |
 | **Falsos positivos** | 0 |
-| **Tasa de acierto** | 19.7% `▓▓░░░░░░░░░░` |
-| **Predicciones auditadas** | 13160 |
+| **Tasa de acierto** | 19.8% `▓▓░░░░░░░░░░` |
+| **Predicciones auditadas** | 13144 |
 | **Pendientes (ventana abierta)** | 200 |
 
 _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún no se sabe si aciertan._
@@ -350,14 +350,14 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 
 | Bot | Aciertos | Tasa | Confianza | Ventana declarada (h) |
 |-----|----------|------|-----------|------------------------|
-| omega | 766/2170 | 35% `▓▓▓░░░░░` | 0.36 | 7.4 |
-| beta1 | 618/2170 | 28% `▓▓░░░░░░` | 0.29 | 7.4 |
-| padre | 462/2170 | 21% `▓▓░░░░░░` | 0.22 | 7.4 |
-| alfa1 | 429/2170 | 20% `▓▓░░░░░░` | 0.21 | 7.4 |
-| delta | 251/2170 | 12% `▓░░░░░░░` | 0.12 | 7.4 |
-| beta2 | 63/2170 | 3% `░░░░░░░░` | 0.03 | 7.4 |
-| jupiter | 8/70 | 11% `▓░░░░░░░` | 0.21 | 229.8 |
-| alfa2 | 1/70 | 1% `░░░░░░░░` | 0.30 | 229.8 |
+| omega | 766/2168 | 35% `▓▓▓░░░░░` | 0.36 | 7.2 |
+| beta1 | 618/2168 | 29% `▓▓░░░░░░` | 0.29 | 7.2 |
+| padre | 462/2168 | 21% `▓▓░░░░░░` | 0.22 | 7.2 |
+| alfa1 | 429/2168 | 20% `▓▓░░░░░░` | 0.21 | 7.2 |
+| delta | 251/2168 | 12% `▓░░░░░░░` | 0.12 | 7.2 |
+| beta2 | 63/2168 | 3% `░░░░░░░░` | 0.03 | 7.2 |
+| jupiter | 6/68 | 9% `▓░░░░░░░` | 0.21 | 230.2 |
+| alfa2 | 1/68 | 1% `░░░░░░░░` | 0.30 | 230.2 |
 
 ### 🎯 Eventos Predichos Correctamente (más recientes primero)
 
@@ -451,7 +451,7 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 - **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
 - **Fase:** trasfondo
 
-_... y 2588 aciertos más en los últimos 30 días_
+_... y 2586 aciertos más en los últimos 30 días_
 
 ---
 *Todos los datos provienen de fuentes públicas oficiales (NOAA, USGS, NASA, ESA). Nada aquí es un pronóstico oficial de protección civil: es investigación de precursores en curso.*
