@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-12-03 14:53 UTC (08:53 UTC-6)
+**Generado:** 2026-12-04 08:58 UTC (02:58 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -10,11 +10,11 @@
 
 | Métrica | Valor | Lectura |
 |---|---|---|
-| Fantasma | 🟡 **9.0** `▓▓░░░░░░░░` | actividad moderada |
+| Fantasma | 🟡 **9.8** `▓▓░░░░░░░░` | actividad moderada |
 | Consenso de los 6 bots | NO_SIGNAL (0%) | evaluando |
 | Muro de los 5 frentes | 2/5 activos | estable — sin convergencia crítica |
 | Precursores detectados | 2 | ["SEISMIC_CLUSTER", "TSUNAMI"] |
-| Hora de la medición | 2026-12-03 14:53 UTC | |
+| Hora de la medición | 2026-12-04 08:56 UTC | |
 
 ## 🚦 Semáforo — reglas fijas del nivel de riesgo
 
@@ -28,7 +28,7 @@
 | 🔵 AZUL | Fantasma <5 con detecciones o muros 1–2 | Seguimiento ampliado |
 | 🟢 VERDE | Fantasma <5, muro 0/5, sin firmas ≥80% | Monitoreo base |
 
-**Nivel del corte: 🟡 AMARILLO** — con Fantasma 9.0, muro 2/5 y firma máxima 93%.
+**Nivel del corte: 🟡 AMARILLO** — con Fantasma 9.8, muro 2/5 y firma máxima 96%.
 
 ## 📈 Operación reciente — hoy vs cómo solía estar
 
@@ -36,9 +36,9 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 9.0 | 11.8 | 10.2 | 21.4 | P49 |
-| Muro de los 5 | 2 | 1.8 | 2.0 | 3 | P79 |
-| Silent Trigger | inactivo | 47% ciclos | 72% ciclos | — | — |
+| Fantasma | 9.8 | 12.2 | 10.8 | 21.4 | P59 |
+| Muro de los 5 | 2 | 1.8 | 2.0 | 3 | P57 |
+| Silent Trigger | inactivo | 36% ciclos | 54% ciclos | — | — |
 | Asertividad viva | 23% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
@@ -49,7 +49,7 @@
 
 | Métrica | Valor |
 |---|---:|
-| Ventanas evaluadas (viva) | 11213 |
+| Ventanas evaluadas (viva) | 11229 |
 | Ventanas con evento real (tasa base) | 97% |
 | Asertividad del sistema | 23% |
 | **Ganancia** (sistema ÷ tasa base) | 0.24× |
@@ -68,10 +68,10 @@
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
 | Tsunami / Maremoto | 70% `▓▓▓▓░` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
-| Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
 | Tsunami / Maremoto | 70% `▓▓▓▓░` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
 | Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
+| Tsunami / Maremoto | 70% `▓▓▓▓░` | regional |
 
 ## 🎯 Firma Match — la memoria reconoce el momento actual
 
@@ -79,10 +79,10 @@
 
 | Parecido | Precedió a | Zona (nodo de la malla) | Veces vista | Suele avisar con |
 |---|---|---|---|---|
-| **93%** `▓▓▓▓▓` | SISMO_M6 | **Grecia Helénica** (37.0, 22.0) · nodo 35 | 22 | ~9 días |
-| **91%** `▓▓▓▓▓` | SISMO_M5 | **GeoBat Sumatra Hidrotermal** (1.0, 98.0) · nodo 109 | 182 | ~8 días |
-| **90%** `▓▓▓▓▓` | SISMO_M5 | **Baja California Sur** (24.1, -110.0) · nodo 14 | 53 | ~8 días |
-| **88%** `▓▓▓▓░` | SISMO_M6 | **GeoBat Yellowstone Geyser** (44.5, -110.5) · nodo 111 | 15 | ~9 días |
+| **96%** `▓▓▓▓▓` | SISMO_M6 | **Grecia Helénica** (37.0, 22.0) · nodo 35 | 22 | ~9 días |
+| **92%** `▓▓▓▓▓` | SISMO_M5 | **GeoBat Sumatra Hidrotermal** (1.0, 98.0) · nodo 109 | 182 | ~8 días |
+| **89%** `▓▓▓▓░` | SISMO_M5 | **Ghost Oaxaca Interior** (16.8, -96.5) · nodo 71 | 169 | ~8 días |
+| **87%** `▓▓▓▓░` | SISMO_M5 | **Baja California Sur** (24.1, -110.0) · nodo 14 | 53 | ~8 días |
 | **86%** `▓▓▓▓░` | SISMO_M5 | **Ghost Scotia Arc** (-57.0, -30.0) · nodo 97 | 63 | ~8 días |
 
 *SISMO_M5 / M6 / M7 = sismo de magnitud 5+, 6+ o 7+. La zona es el punto de la malla global UVG-125 donde se aprendió la firma (nombre y coordenadas lat, lon); los nodos 'Ghost' son puntos teóricos de la malla sin estación física encima.*
@@ -120,13 +120,13 @@
 
 | Bot | Firmas aprendidas | Veces confirmadas | Credibilidad |
 |---|---|---|---|
-| alfa1 | 114 | 49,001 | 0.30 `▓░░░░░` |
-| beta1 | 494 | 49,001 | 0.30 `▓░░░░░` |
+| alfa1 | 114 | 49,001 | 0.31 `▓░░░░░` |
+| beta1 | 494 | 49,001 | 0.31 `▓░░░░░` |
 | beta2 | 467 | 21,720 | 0.30 `▓░░░░░` |
-| delta | 380 | 15,727 | 0.54 `▓▓░░░░` |
-| omega | 360 | 179,235 | 0.30 `▓░░░░░` |
-| padre | 2,249 | 49,001 | 0.30 `▓░░░░░` |
-| alfa2 | _en vivo · 32 ciclos · 6350 pases observados_ | — | 0.30 `▓░░░░░` |
+| delta | 380 | 15,727 | 0.48 `▓▓░░░░` |
+| omega | 360 | 179,235 | 0.31 `▓░░░░░` |
+| padre | 2,249 | 49,001 | 0.31 `▓░░░░░` |
+| alfa2 | _en vivo · 2 ciclos · 393 pases observados_ | — | 0.30 `▓░░░░░` |
 | jupiter | _en vivo · atención colectiva_ | — | 0.30 `▓░░░░░` |
 
 ## 🎯 Asertividad — ¿qué tan bien le ha ido?
@@ -136,21 +136,21 @@
 | Métrica | Valor |
 |---|---|
 | **Histórica** (examen sobre 32 años) | 98.0% |
-| **Viva** (operación real, auditada) | 22.9% |
+| **Viva** (operación real, auditada) | 22.8% |
 | **Últimos 7 días** (viva) | — |
 
 ### Por bot
 
 | Bot | Histórica | Viva | Viva 7d | Credibilidad |
 |---|---|---|---|---|
-| alfa1 | 98.3% | 23.1% | — | 0.30 |
+| alfa1 | 98.3% | 23.0% | — | 0.31 |
 | alfa2 | 3.1% | 3.1% | — | 0.30 |
-| beta1 | 98.2% | 38.0% | — | 0.30 |
-| beta2 | 95.4% | 14.3% | — | 0.30 |
-| delta | 94.4% | 18.4% | — | 0.54 |
-| jupiter | 12.0% | 12.0% | — | 0.30 |
-| omega | 99.5% | 24.4% | — | 0.30 |
-| padre | 97.5% | 30.8% | — | 0.30 |
+| beta1 | 98.2% | 37.9% | — | 0.31 |
+| beta2 | 95.4% | 14.2% | — | 0.30 |
+| delta | 94.4% | 18.5% | — | 0.48 |
+| jupiter | 11.9% | 11.9% | — | 0.30 |
+| omega | 99.5% | 24.4% | — | 0.31 |
+| padre | 97.5% | 30.7% | — | 0.31 |
 
 *La histórica mide reconocimiento de patrones dentro de los mismos datos con que se entrenó (por eso es tan alta). La viva es la prueba honesta: predicciones a futuro calificadas contra la realidad.*
 
@@ -307,14 +307,14 @@
 > El Juez es un auditor que **nunca predice**: solo registra cada aviso de los bots y, cuando se cierra la ventana de 72 horas, lo compara contra el catálogo sísmico real (USGS) y dicta sentencia. Dejar pasar un evento castiga 10 veces más que una falsa alarma — preferimos un sistema nervioso a uno dormido. **Solo la fase viva puntúa asertividad**; el resto es bitácora de entrenamiento y no se mezcla.
 
 **Operación viva (lo que cuenta):**
-- ACIERTO — avisó y el evento ocurrió: 2,563
-- FALLO — el evento ocurrió sin aviso (lo más castigado): 8,648
+- ACIERTO — avisó y el evento ocurrió: 2,565
+- FALLO — el evento ocurrió sin aviso (lo más castigado): 8,662
 - FALSO POSITIVO — avisó y no pasó nada: 2
-- PENDIENTE — ventana de 72h aún abierta: 168
+- PENDIENTE — ventana de 72h aún abierta: 160
 
 **Bitácora de entrenamiento (reconocimiento/backtest/trasfondo — no puntúa):**
-- ACIERTO: 222,210
-- FALLO: 103,974
+- ACIERTO: 222,588
+- FALLO: 105,396
 
 ## 🧾 Bitácora del sistema — versión, cambios y salud
 
@@ -323,10 +323,10 @@
 | Campo | Este corte | Corte anterior | Cambio |
 |---|---|---|---|
 | Versión del modelo | 2.5.0-shadow-node | — | — |
-| Asertividad viva | 22.9% | — | — |
-| Aciertos / Fallos (vivos) | 2,563 / 8,648 | — | — aciertos |
-| Pendientes de auditoría | 168 | — | — |
-| Pesos de bots | alfa1 0.30, alfa2 0.30, beta1 0.30, beta2 0.30, delta 0.54, jupiter 0.30, omega 0.30, padre 0.30 | — | primera bitácora |
+| Asertividad viva | 22.8% | — | — |
+| Aciertos / Fallos (vivos) | 2,565 / 8,662 | — | — aciertos |
+| Pendientes de auditoría | 160 | — | — |
+| Pesos de bots | alfa1 0.31, alfa2 0.30, beta1 0.31, beta2 0.30, delta 0.48, jupiter 0.30, omega 0.31, padre 0.31 | — | primera bitácora |
 
 
 ## ✅ Aciertos y Predicciones Correctas
@@ -337,12 +337,12 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Aciertos** | 1895 |
-| **Fallos** | 7641 |
+| **Aciertos** | 1928 |
+| **Fallos** | 7600 |
 | **Falsos positivos** | 0 |
-| **Tasa de acierto** | 19.9% `▓▓░░░░░░░░░░` |
-| **Predicciones auditadas** | 9536 |
-| **Pendientes (ventana abierta)** | 168 |
+| **Tasa de acierto** | 20.2% `▓▓░░░░░░░░░░` |
+| **Predicciones auditadas** | 9528 |
+| **Pendientes (ventana abierta)** | 160 |
 
 _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún no se sabe si aciertan._
 
@@ -350,110 +350,110 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 
 | Bot | Aciertos | Tasa | Confianza | Ventana declarada (h) |
 |-----|----------|------|-----------|------------------------|
-| omega | 552/1567 | 35% `▓▓▓░░░░░` | 0.37 | 9.9 |
-| beta1 | 451/1567 | 29% `▓▓░░░░░░` | 0.30 | 9.9 |
-| padre | 344/1567 | 22% `▓▓░░░░░░` | 0.22 | 9.9 |
-| alfa1 | 309/1567 | 20% `▓▓░░░░░░` | 0.21 | 9.9 |
-| delta | 196/1567 | 13% `▓░░░░░░░` | 0.12 | 9.9 |
-| beta2 | 41/1567 | 3% `░░░░░░░░` | 0.03 | 9.9 |
-| jupiter | 2/67 | 3% `░░░░░░░░` | 0.20 | 231.3 |
-| alfa2 | 0/67 | 0% `░░░░░░░░` | 0.30 | 231.3 |
+| omega | 554/1566 | 35% `▓▓▓░░░░░` | 0.37 | 9.6 |
+| beta1 | 463/1566 | 30% `▓▓░░░░░░` | 0.31 | 9.6 |
+| padre | 352/1566 | 22% `▓▓░░░░░░` | 0.23 | 9.6 |
+| alfa1 | 313/1566 | 20% `▓▓░░░░░░` | 0.21 | 9.6 |
+| delta | 202/1566 | 13% `▓░░░░░░░` | 0.12 | 9.6 |
+| beta2 | 42/1566 | 3% `░░░░░░░░` | 0.03 | 9.6 |
+| jupiter | 2/66 | 3% `░░░░░░░░` | 0.20 | 228.7 |
+| alfa2 | 0/66 | 0% `░░░░░░░░` | 0.30 | 228.7 |
 
 ### 🎯 Eventos Predichos Correctamente (más recientes primero)
 
-#### DELTA — watch M6.8 (nodos de la predicción)
-
-- **Predicción:** 2026-11-24 02:51 UTC
-- **Ventana declarada:** 218h
-- **Resuelta por el Juez:** 2026-12-03 14:53:29
-- **Verdad registrada:** 7 eventos en ventana de 218h (máx M6.8, nodos de la predicción)
-- **Confianza:** 48.6% `▓▓▓▓▓░░░░░`
-- **Fase:** viva
-
-#### DELTA — watch M6.8 (nodos de la predicción)
-
-- **Predicción:** 2026-11-23 14:17 UTC
-- **Ventana declarada:** 218h
-- **Resuelta por el Juez:** 2026-12-03 14:53:28
-- **Verdad registrada:** 6 eventos en ventana de 218h (máx M6.8, nodos de la predicción)
-- **Confianza:** 48.6% `▓▓▓▓▓░░░░░`
-- **Fase:** viva
-
-#### DELTA — watch M6.8 (nodos de la predicción)
-
-- **Predicción:** 2026-11-23 02:26 UTC
-- **Ventana declarada:** 218h
-- **Resuelta por el Juez:** 2026-12-02 10:34:13
-- **Verdad registrada:** 7 eventos en ventana de 218h (máx M6.8, nodos de la predicción)
-- **Confianza:** 71.3% `▓▓▓▓▓▓▓░░░`
-- **Fase:** viva
-
-#### DELTA — watch M6.8 (nodos de la predicción)
-
-- **Predicción:** 2026-11-22 21:40 UTC
-- **Ventana declarada:** 218h
-- **Resuelta por el Juez:** 2026-12-02 10:34:12
-- **Verdad registrada:** 7 eventos en ventana de 218h (máx M6.8, nodos de la predicción)
-- **Confianza:** 71.3% `▓▓▓▓▓▓▓░░░`
-- **Fase:** viva
-
-#### DELTA — watch M6.8 (nodos de la predicción)
-
-- **Predicción:** 2026-11-22 14:28 UTC
-- **Ventana declarada:** 218h
-- **Resuelta por el Juez:** 2026-12-02 10:34:12
-- **Verdad registrada:** 7 eventos en ventana de 218h (máx M6.8, nodos de la predicción)
-- **Confianza:** 71.3% `▓▓▓▓▓▓▓░░░`
-- **Fase:** viva
-
-#### DELTA — watch M6.8 (nodos de la predicción)
-
-- **Predicción:** 2026-11-22 06:04 UTC
-- **Ventana declarada:** 218h
-- **Resuelta por el Juez:** 2026-12-01 10:33:20
-- **Verdad registrada:** 7 eventos en ventana de 218h (máx M6.8, nodos de la predicción)
-- **Confianza:** 71.3% `▓▓▓▓▓▓▓░░░`
-- **Fase:** viva
-
-#### DELTA — watch M6.8 (nodos de la predicción)
-
-- **Predicción:** 2026-11-21 22:58 UTC
-- **Ventana declarada:** 218h
-- **Resuelta por el Juez:** 2026-12-01 10:33:19
-- **Verdad registrada:** 7 eventos en ventana de 218h (máx M6.8, nodos de la predicción)
-- **Confianza:** 71.3% `▓▓▓▓▓▓▓░░░`
-- **Fase:** viva
-
-#### DELTA — watch M6.8 (nodos de la predicción)
-
-- **Predicción:** 2026-11-21 17:16 UTC
-- **Ventana declarada:** 218h
-- **Resuelta por el Juez:** 2026-11-30 21:03:47
-- **Verdad registrada:** 6 eventos en ventana de 218h (máx M6.8, nodos de la predicción)
-- **Confianza:** 71.3% `▓▓▓▓▓▓▓░░░`
-- **Fase:** viva
-
 #### PADRE — alert — (—)
 
-- **Predicción:** 2026-11-21 09:31 UTC
+- **Predicción:** 2026-12-04 08:57 UTC
 - **Ventana declarada:** 0h
-- **Resuelta por el Juez:** 2026-11-21 09:31:06
+- **Resuelta por el Juez:** 2026-12-04 08:57:46
 - **Verdad registrada:** 2025-01-04 12:36|nodo99|M4.2
 - **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
 - **Fase:** trasfondo
 
 #### PADRE — alert — (—)
 
-- **Predicción:** 2026-11-21 09:31 UTC
+- **Predicción:** 2026-12-04 08:57 UTC
 - **Ventana declarada:** 0h
-- **Resuelta por el Juez:** 2026-11-21 09:31:06
+- **Resuelta por el Juez:** 2026-12-04 08:57:45
 - **Verdad registrada:** 2025-01-05 14:04|nodo99|M4.4
 - **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
 - **Fase:** trasfondo
 
-_... y 1885 aciertos más en los últimos 30 días_
+#### PADRE — alert — (—)
+
+- **Predicción:** 2026-12-04 08:57 UTC
+- **Ventana declarada:** 0h
+- **Resuelta por el Juez:** 2026-12-04 08:57:45
+- **Verdad registrada:** 2025-01-07 08:00|nodo99|M4.2
+- **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
+- **Fase:** trasfondo
+
+#### OMEGA — alert — (—)
+
+- **Predicción:** 2026-12-04 08:57 UTC
+- **Ventana declarada:** 0h
+- **Resuelta por el Juez:** 2026-12-04 08:57:44
+- **Verdad registrada:** 2025-01-08 11:16|nodo84|M4.3
+- **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
+- **Fase:** trasfondo
+
+#### BETA1 — alert — (—)
+
+- **Predicción:** 2026-12-04 08:57 UTC
+- **Ventana declarada:** 0h
+- **Resuelta por el Juez:** 2026-12-04 08:57:42
+- **Verdad registrada:** 2025-01-17 19:59|nodo111|M3.3
+- **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
+- **Fase:** trasfondo
+
+#### ALFA1 — alert — (—)
+
+- **Predicción:** 2026-12-04 08:57 UTC
+- **Ventana declarada:** 0h
+- **Resuelta por el Juez:** 2026-12-04 08:57:42
+- **Verdad registrada:** 2025-01-17 19:59|nodo111|M3.3
+- **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
+- **Fase:** trasfondo
+
+#### OMEGA — alert — (—)
+
+- **Predicción:** 2026-12-04 08:57 UTC
+- **Ventana declarada:** 0h
+- **Resuelta por el Juez:** 2026-12-04 08:57:41
+- **Verdad registrada:** 2025-01-20 12:50|nodo81|M4.2
+- **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
+- **Fase:** trasfondo
+
+#### BETA1 — alert — (—)
+
+- **Predicción:** 2026-12-04 08:57 UTC
+- **Ventana declarada:** 0h
+- **Resuelta por el Juez:** 2026-12-04 08:57:41
+- **Verdad registrada:** 2025-01-20 12:50|nodo81|M4.2
+- **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
+- **Fase:** trasfondo
+
+#### PADRE — alert — (—)
+
+- **Predicción:** 2026-12-04 08:57 UTC
+- **Ventana declarada:** 0h
+- **Resuelta por el Juez:** 2026-12-04 08:57:41
+- **Verdad registrada:** 2025-01-25 06:57|nodo35|M4.0
+- **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
+- **Fase:** trasfondo
+
+#### OMEGA — alert — (—)
+
+- **Predicción:** 2026-12-04 08:57 UTC
+- **Ventana declarada:** 0h
+- **Resuelta por el Juez:** 2026-12-04 08:57:41
+- **Verdad registrada:** 2025-01-25 06:57|nodo35|M4.0
+- **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
+- **Fase:** trasfondo
+
+_... y 1918 aciertos más en los últimos 30 días_
 
 ---
 *Todos los datos provienen de fuentes públicas oficiales (NOAA, USGS, NASA, ESA). Nada aquí es un pronóstico oficial de protección civil: es investigación de precursores en curso.*
 
-*Ciclos totales: 336 · Sentinel Omega · Fractal Core Research*
+*Ciclos totales: 306 · Sentinel Omega · Fractal Core Research*
