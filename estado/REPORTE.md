@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-12-06 21:44 UTC (15:44 UTC-6)
+**Generado:** 2026-12-07 00:14 UTC (18:14 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -36,9 +36,9 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 8.7 | 10.4 | 10.9 | 21.4 | P34 |
-| Muro de los 5 | 2 | 1.9 | 1.9 | 3 | P66 |
-| Silent Trigger | activo | 50% ciclos | 51% ciclos | — | — |
+| Fantasma | 8.7 | 10.3 | 11.0 | 21.4 | P33 |
+| Muro de los 5 | 2 | 2.0 | 1.9 | 3 | P66 |
+| Silent Trigger | activo | 54% ciclos | 51% ciclos | — | — |
 | Asertividad viva | 23% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
@@ -338,10 +338,10 @@
 | Métrica | Valor |
 |---------|-------|
 | **Aciertos** | 1939 |
-| **Fallos** | 7597 |
+| **Fallos** | 7589 |
 | **Falsos positivos** | 0 |
-| **Tasa de acierto** | 20.3% `▓▓░░░░░░░░░░` |
-| **Predicciones auditadas** | 9536 |
+| **Tasa de acierto** | 20.4% `▓▓░░░░░░░░░░` |
+| **Predicciones auditadas** | 9528 |
 | **Pendientes (ventana abierta)** | 144 |
 
 _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún no se sabe si aciertan._
@@ -350,14 +350,14 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 
 | Bot | Aciertos | Tasa | Confianza | Ventana declarada (h) |
 |-----|----------|------|-----------|------------------------|
-| omega | 554/1567 | 35% `▓▓▓░░░░░` | 0.37 | 9.7 |
-| beta1 | 463/1567 | 30% `▓▓░░░░░░` | 0.31 | 9.7 |
-| padre | 353/1567 | 23% `▓▓░░░░░░` | 0.23 | 9.7 |
-| alfa1 | 313/1567 | 20% `▓▓░░░░░░` | 0.21 | 9.7 |
-| delta | 211/1567 | 13% `▓░░░░░░░` | 0.13 | 9.7 |
-| beta2 | 42/1567 | 3% `░░░░░░░░` | 0.03 | 9.7 |
-| jupiter | 3/67 | 4% `░░░░░░░░` | 0.21 | 226.1 |
-| alfa2 | 0/67 | 0% `░░░░░░░░` | 0.30 | 226.1 |
+| omega | 554/1566 | 35% `▓▓▓░░░░░` | 0.37 | 9.5 |
+| beta1 | 463/1566 | 30% `▓▓░░░░░░` | 0.31 | 9.5 |
+| padre | 353/1566 | 23% `▓▓░░░░░░` | 0.23 | 9.5 |
+| alfa1 | 313/1566 | 20% `▓▓░░░░░░` | 0.21 | 9.5 |
+| delta | 211/1566 | 13% `▓░░░░░░░` | 0.13 | 9.5 |
+| beta2 | 42/1566 | 3% `░░░░░░░░` | 0.03 | 9.5 |
+| jupiter | 3/66 | 5% `░░░░░░░░` | 0.21 | 226.2 |
+| alfa2 | 0/66 | 0% `░░░░░░░░` | 0.30 | 226.2 |
 
 ### 🎯 Eventos Predichos Correctamente (más recientes primero)
 
