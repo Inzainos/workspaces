@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-12-08 17:59 UTC (11:59 UTC-6)
+**Generado:** 2026-12-09 03:33 UTC (21:33 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -10,11 +10,11 @@
 
 | Métrica | Valor | Lectura |
 |---|---|---|
-| Fantasma | 🟡 **10.4** `▓▓░░░░░░░░` | actividad moderada |
+| Fantasma | 🟡 **10.1** `▓▓░░░░░░░░` | actividad moderada |
 | Consenso de los 6 bots | NO_SIGNAL (0%) | evaluando |
-| Muro de los 5 frentes | 1/5 activos | estable — sin convergencia crítica |
-| Precursores detectados | 1 | ["SEISMIC_CLUSTER"] |
-| Hora de la medición | 2026-12-08 17:59 UTC | |
+| Muro de los 5 frentes | 2/5 activos | estable — sin convergencia crítica |
+| Precursores detectados | 2 | ["SILENT_TRIGGER", "SEISMIC_CLUSTER"] |
+| Hora de la medición | 2026-12-09 03:32 UTC | |
 
 ## 🚦 Semáforo — reglas fijas del nivel de riesgo
 
@@ -28,7 +28,7 @@
 | 🔵 AZUL | Fantasma <5 con detecciones o muros 1–2 | Seguimiento ampliado |
 | 🟢 VERDE | Fantasma <5, muro 0/5, sin firmas ≥80% | Monitoreo base |
 
-**Nivel del corte: 🟡 AMARILLO** — con Fantasma 10.4, muro 1/5 y firma máxima 91%.
+**Nivel del corte: 🟡 AMARILLO** — con Fantasma 10.1, muro 2/5 y firma máxima 91%.
 
 ## 📈 Operación reciente — hoy vs cómo solía estar
 
@@ -36,9 +36,9 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 10.4 | 10.9 | 10.9 | 21.4 | P56 |
-| Muro de los 5 | 1 | 1.6 | 1.9 | 3 | P45 |
-| Silent Trigger | inactivo | 36% ciclos | 50% ciclos | — | — |
+| Fantasma | 10.1 | 10.8 | 10.7 | 21.4 | P56 |
+| Muro de los 5 | 2 | 1.6 | 1.9 | 3 | P68 |
+| Silent Trigger | activo | 40% ciclos | 54% ciclos | — | — |
 | Asertividad viva | 23% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
@@ -65,12 +65,12 @@
 | Precursor | Confianza | Zona |
 |---|---|---|
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
+| Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
+| Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
 | Patrón Silent Trigger (Calma) | 80% `▓▓▓▓░` | global |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
-| Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
-| Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
 
 ## 🎯 Firma Match — la memoria reconoce el momento actual
@@ -79,11 +79,11 @@
 
 | Parecido | Precedió a | Zona (nodo de la malla) | Veces vista | Suele avisar con |
 |---|---|---|---|---|
-| **91%** `▓▓▓▓▓` | SISMO_M6 | **Baja California Sur** (24.1, -110.0) · nodo 14 | 6 | ~9 días |
-| **90%** `▓▓▓▓░` | SISMO_M5 | **Ghost Oaxaca Interior** (16.8, -96.5) · nodo 71 | 169 | ~8 días |
-| **89%** `▓▓▓▓░` | SISMO_M5 | **Grecia Helénica** (37.0, 22.0) · nodo 35 | 94 | ~8 días |
-| **88%** `▓▓▓▓░` | SISMO_M7 | **Ghost Baja-Sonora** (28.0, -113.0) · nodo 55 | 12 | ~12 días |
-| **87%** `▓▓▓▓░` | SISMO_M5 | **Baja California Sur** (24.1, -110.0) · nodo 14 | 66 | ~8 días |
+| **91%** `▓▓▓▓▓` | SISMO_M5 | **Ghost Oaxaca Interior** (16.8, -96.5) · nodo 71 | 169 | ~8 días |
+| **90%** `▓▓▓▓▓` | SISMO_M6 | **Baja California Sur** (24.1, -110.0) · nodo 14 | 6 | ~9 días |
+| **90%** `▓▓▓▓░` | SISMO_M5 | **Grecia Helénica** (37.0, 22.0) · nodo 35 | 94 | ~8 días |
+| **89%** `▓▓▓▓░` | SISMO_M7 | **Ghost Baja-Sonora** (28.0, -113.0) · nodo 55 | 12 | ~12 días |
+| **88%** `▓▓▓▓░` | SISMO_M6 | **Tonga-Kermadec** (-20.0, -175.0) · nodo 26 | 8 | ~9 días |
 
 *SISMO_M5 / M6 / M7 = sismo de magnitud 5+, 6+ o 7+. La zona es el punto de la malla global UVG-125 donde se aprendió la firma (nombre y coordenadas lat, lon); los nodos 'Ghost' son puntos teóricos de la malla sin estación física encima.*
 
@@ -126,7 +126,7 @@
 | delta | 380 | 15,727 | 0.60 `▓▓░░░░` |
 | omega | 360 | 179,235 | 0.30 `▓░░░░░` |
 | padre | 2,249 | 49,001 | 0.30 `▓░░░░░` |
-| alfa2 | _en vivo · 13 ciclos · 2584 pases observados_ | — | 0.30 `▓░░░░░` |
+| alfa2 | _en vivo · 14 ciclos · 2788 pases observados_ | — | 0.30 `▓░░░░░` |
 | jupiter | _en vivo · atención colectiva_ | — | 0.30 `▓░░░░░` |
 
 ## 🎯 Asertividad — ¿qué tan bien le ha ido?
@@ -310,7 +310,7 @@
 - ACIERTO — avisó y el evento ocurrió: 2,578
 - FALLO — el evento ocurrió sin aviso (lo más castigado): 8,737
 - FALSO POSITIVO — avisó y no pasó nada: 2
-- PENDIENTE — ventana de 72h aún abierta: 160
+- PENDIENTE — ventana de 72h aún abierta: 168
 
 **Bitácora de entrenamiento (reconocimiento/backtest/trasfondo — no puntúa):**
 - ACIERTO: 222,588
@@ -325,7 +325,7 @@
 | Versión del modelo | 2.5.0-shadow-node | — | — |
 | Asertividad viva | 22.8% | — | — |
 | Aciertos / Fallos (vivos) | 2,578 / 8,737 | — | — aciertos |
-| Pendientes de auditoría | 160 | — | — |
+| Pendientes de auditoría | 168 | — | — |
 | Pesos de bots | alfa1 0.30, alfa2 0.30, beta1 0.30, beta2 0.30, delta 0.60, jupiter 0.30, omega 0.30, padre 0.30 | — | primera bitácora |
 
 
@@ -338,11 +338,11 @@
 | Métrica | Valor |
 |---------|-------|
 | **Aciertos** | 1940 |
-| **Fallos** | 7556 |
+| **Fallos** | 7540 |
 | **Falsos positivos** | 0 |
-| **Tasa de acierto** | 20.4% `▓▓░░░░░░░░░░` |
-| **Predicciones auditadas** | 9496 |
-| **Pendientes (ventana abierta)** | 160 |
+| **Tasa de acierto** | 20.5% `▓▓░░░░░░░░░░` |
+| **Predicciones auditadas** | 9480 |
+| **Pendientes (ventana abierta)** | 168 |
 
 _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún no se sabe si aciertan._
 
@@ -350,14 +350,14 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 
 | Bot | Aciertos | Tasa | Confianza | Ventana declarada (h) |
 |-----|----------|------|-----------|------------------------|
-| omega | 554/1562 | 35% `▓▓▓░░░░░` | 0.37 | 8.9 |
-| beta1 | 463/1562 | 30% `▓▓░░░░░░` | 0.31 | 8.9 |
-| padre | 353/1562 | 23% `▓▓░░░░░░` | 0.23 | 8.9 |
-| alfa1 | 313/1562 | 20% `▓▓░░░░░░` | 0.21 | 8.9 |
-| delta | 213/1562 | 14% `▓░░░░░░░` | 0.13 | 8.9 |
-| beta2 | 42/1562 | 3% `░░░░░░░░` | 0.03 | 8.9 |
-| jupiter | 2/62 | 3% `░░░░░░░░` | 0.21 | 223.2 |
-| alfa2 | 0/62 | 0% `░░░░░░░░` | 0.30 | 223.2 |
+| omega | 554/1560 | 36% `▓▓▓░░░░░` | 0.37 | 8.6 |
+| beta1 | 463/1560 | 30% `▓▓░░░░░░` | 0.31 | 8.6 |
+| padre | 353/1560 | 23% `▓▓░░░░░░` | 0.23 | 8.6 |
+| alfa1 | 313/1560 | 20% `▓▓░░░░░░` | 0.21 | 8.6 |
+| delta | 213/1560 | 14% `▓░░░░░░░` | 0.13 | 8.6 |
+| beta2 | 42/1560 | 3% `░░░░░░░░` | 0.03 | 8.6 |
+| jupiter | 2/60 | 3% `░░░░░░░░` | 0.21 | 224.2 |
+| alfa2 | 0/60 | 0% `░░░░░░░░` | 0.30 | 224.2 |
 
 ### 🎯 Eventos Predichos Correctamente (más recientes primero)
 
@@ -456,4 +456,4 @@ _... y 1930 aciertos más en los últimos 30 días_
 ---
 *Todos los datos provienen de fuentes públicas oficiales (NOAA, USGS, NASA, ESA). Nada aquí es un pronóstico oficial de protección civil: es investigación de precursores en curso.*
 
-*Ciclos totales: 317 · Sentinel Omega · Fractal Core Research*
+*Ciclos totales: 318 · Sentinel Omega · Fractal Core Research*
