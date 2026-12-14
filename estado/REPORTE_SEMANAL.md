@@ -1,16 +1,16 @@
 # 📅 Reporte semanal — Sentinel Omega
-*Generado 2026-12-06 18:14 hora MX — ventana 7 días*
+*Generado 2026-12-14 01:55 hora MX — ventana 7 días*
 
 ## Resumen
-- Ciclos corridos: **16**
-- Fantasma medio del periodo: **10.2**
-- Fantasma máximo: **16.2**
-- Breaches del Muro: **4**
+- Ciclos corridos: **13**
+- Fantasma medio del periodo: **10.1**
+- Fantasma máximo: **13.9**
+- Breaches del Muro: **0**
 - Asertividad viva del periodo: **—** (n=0 resueltas)
 
 ## Cimática
-- Patrones `general`: 739 (frecuencia máx 10)
-- Patrones `nodo`: 2152 (frecuencia máx 15)
+- Patrones `general`: 752 (frecuencia máx 10)
+- Patrones `nodo`: 2191 (frecuencia máx 15)
 
 | Patrón | Ámbito | Evento asociado | Frecuencia |
 |---|---|---|---:|
