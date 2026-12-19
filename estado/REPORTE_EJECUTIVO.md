@@ -5,8 +5,8 @@
 **Sistema:** Sentinel Omega  
 **Versión del modelo:** 2.5.0-shadow-node  
 **Versión del reporte:** 1.0-omega  
-**Ciclo total:** 332  
-**Fecha de generación:** 2026-12-19 07:40 UTC / 2026-12-19 01:40 UTC-6  
+**Ciclo total:** 333  
+**Fecha de generación:** 2026-12-19 13:59 UTC / 2026-12-19 07:59 UTC-6  
 **Ventana analizada:** 2026-12-05 a 2026-12-19  
 **Fuentes activas:** NOAA / USGS / NASA / ESA / Tomsk / IERS / OpenWeatherMap / Yahoo Finance  
 **Estado ejecutivo del sistema:** NARANJA  
@@ -31,7 +31,7 @@
 | Consenso de bots | 0% | 60% | sin consenso | NO_SIGNAL |
 | Muro de los 5 | 3/5 | 3/5 | 🚨 BREACH | convergencia multi-dominio |
 | Precursores activos | 3 | 2 | elevado | señales individuales del escáner |
-| Auditoría pendiente | 176 | — | ventanas de 72h abiertas | el Juez las resuelve contra USGS |
+| Auditoría pendiente | 184 | — | ventanas de 72h abiertas | el Juez las resuelve contra USGS |
 
 ---
 
@@ -59,7 +59,7 @@ El sistema está en FASE DE CARGA: actividad por encima del fondo sin convergenc
 
 | Variable | Ciclo actual | Ciclo previo | Cambio absoluto | Cambio relativo | Lectura |
 |---|---:|---:|---:|---:|---|
-| Fantasma | 6.8 | 7.4 | -0.6 | -8% | baja |
+| Fantasma | 6.8 | 6.8 | -0.0 | -1% | baja |
 | Consenso | 0.00 | 0.00 | +0.00 | — | estable |
 | Muro de los 5 | 3 | 3 | +0 | +0% | estable |
 | Precursores | 3 | 3 | +0 | +0% | estable |
@@ -77,7 +77,7 @@ El sistema está CONSISTENTE con el corte previo.
 
 | Métrica | Actual | Promedio 7d | Promedio 30d | Máximo 30d | Mínimo 30d | Percentil actual |
 |---|---:|---:|---:|---:|---:|---:|
-| Fantasma | 6.8 | 8.7 | 10.0 | 21.4 | 6.8 | P2 |
+| Fantasma | 6.8 | 8.5 | 9.9 | 21.4 | 6.8 | P2 |
 | Muro de los 5 | 3 | — | 1.9 | 3 | 1 | P100 |
 | Silent Trigger | activo | — | — | — | — | — |
 | Consenso | 0% | — | — | — | — | — |
@@ -100,9 +100,9 @@ La ventana viene del lag histórico de las firmas coincidentes (cuánto suelen t
 |---|---|---|---:|---:|---|---|
 | 1 | GeoBat Rivera Plate Deep (20.5, -107.5) | SISMO_M5 | 95% | 121 | ~8 días | real |
 | 2 | San Andreas S (33.9, -116.5) | SISMO_M7 | 94% | 6 | ~12 días | real |
-| 3 | GeoBat Rivera Plate Deep (20.5, -107.5) | SISMO_M6 | 93% | 7 | ~9 días | real |
-| 4 | Islandia Rift (65.0, -18.0) | SISMO_M5 | 88% | 177 | ~8 días | real |
-| 5 | GeoBat Sumatra Hidrotermal (1.0, 98.0) | SISMO_M5 | 88% | 27 | ~8 días | real |
+| 3 | GeoBat Rivera Plate Deep (20.5, -107.5) | SISMO_M6 | 92% | 7 | ~9 días | real |
+| 4 | Islandia Rift (65.0, -18.0) | SISMO_M5 | 89% | 177 | ~8 días | real |
+| 5 | GeoBat Turquía Geotermal (38.5, 29.0) | SISMO_M5 | 87% | 240 | ~8 días | real |
 
 ### Lectura regional
 
@@ -110,8 +110,8 @@ La ventana viene del lag histórico de las firmas coincidentes (cuánto suelen t
 |---|---|---|---|
 | Mexico | 2 | ALTA | parecido máx 95% |
 | California | 1 | ALTA | parecido máx 94% |
-| Atlantic | 1 | ALTA | parecido máx 88% |
-| Indonesia | 1 | ALTA | parecido máx 88% |
+| Atlantic | 1 | ALTA | parecido máx 89% |
+| Turkey | 1 | ALTA | parecido máx 87% |
 
 ---
 
@@ -149,9 +149,9 @@ Las señales apuntan a CARGA SILENCIOSA: calma geomagnética sostenida con activ
 |---|---|---|---|---:|---:|---|---|
 | 1 | #2276 | SISMO_M5 | GeoBat Rivera Plate Deep | 95% | 121 | ~8d | ALTA |
 | 2 | #2766 | SISMO_M7 | San Andreas S | 94% | 6 | ~12d | BAJA |
-| 3 | #2569 | SISMO_M6 | GeoBat Rivera Plate Deep | 93% | 7 | ~9d | BAJA |
-| 4 | #2558 | SISMO_M5 | Islandia Rift | 88% | 177 | — | ALTA |
-| 5 | #3383 | SISMO_M5 | GeoBat Sumatra Hidrotermal | 88% | 27 | — | MEDIA |
+| 3 | #2569 | SISMO_M6 | GeoBat Rivera Plate Deep | 92% | 7 | ~9d | BAJA |
+| 4 | #2558 | SISMO_M5 | Islandia Rift | 89% | 177 | — | ALTA |
+| 5 | #2414 | SISMO_M5 | GeoBat Turquía Geotermal | 87% | 240 | — | ALTA |
 
 ### Lectura de memoria
 
@@ -190,7 +190,7 @@ La memoria reconoce un patrón ROBUSTO: al menos una firma consolidada con cient
 |---|---:|---:|---|
 | Aciertos | 2,599 | — | asertividad viva |
 | Fallos | 8,884 | — | castigo asimétrico aplicado |
-| Pendientes | 176 | — | ventanas de 72h abiertas |
+| Pendientes | 184 | — | ventanas de 72h abiertas |
 
 El patrón de fallos sugiere revisar la sensibilidad del consenso (posible sub-alerta) y el sesgo de nodos con poca memoria.
 
@@ -265,7 +265,7 @@ Sentinel Omega trabaja en ventanas de DÍAS (anticipación estadística de precu
 
 ## 12. Cierre ejecutivo
 
-El sistema opera en estado NARANJA (pre-escalamiento). El sistema está en FASE DE CARGA: actividad por encima del fondo sin convergencia crítica completa. La ventana de atención sugerida va del 2026-12-25 al 2026-12-31, basada en MURO DE LAGS (SISMO_M5, SISMO_M6, SISMO_M7). La memoria total es de 4,064 firmas en 6 bots (Omega ya integrado al entrenamiento con su dominio de ritmo cósmico), con 176 avisos pendientes de auditoría. La decisión operativa actual es REVISAR: elevar la revisión manual de los nodos coincidentes y vigilar la ventana señalada.
+El sistema opera en estado NARANJA (pre-escalamiento). El sistema está en FASE DE CARGA: actividad por encima del fondo sin convergencia crítica completa. La ventana de atención sugerida va del 2026-12-25 al 2026-12-31, basada en MURO DE LAGS (SISMO_M5, SISMO_M6, SISMO_M7). La memoria total es de 4,064 firmas en 6 bots (Omega ya integrado al entrenamiento con su dominio de ritmo cósmico), con 184 avisos pendientes de auditoría. La decisión operativa actual es REVISAR: elevar la revisión manual de los nodos coincidentes y vigilar la ventana señalada.
 
 ---
 
@@ -273,16 +273,16 @@ El sistema opera en estado NARANJA (pre-escalamiento). El sistema está en FASE 
 
 | Métrica | Valor |
 |---------|-------|
-| Aciertos | 16298 |
-| Fallos | 63478 |
+| Aciertos | 15914 |
+| Fallos | 62038 |
 | Tasa de acierto | 20.4% |
-| Total predicciones auditadas | 79776 |
+| Total predicciones auditadas | 77952 |
 
-- **omega**: 4809/13122 aciertos (37%)
-- **beta1**: 3875/13122 aciertos (30%)
-- **padre**: 2760/13122 aciertos (21%)
-- **alfa1**: 2565/13122 aciertos (20%)
-- **delta**: 1575/13122 aciertos (12%)
+- **omega**: 4694/12819 aciertos (37%)
+- **beta1**: 3786/12819 aciertos (30%)
+- **padre**: 2693/12819 aciertos (21%)
+- **alfa1**: 2508/12819 aciertos (20%)
+- **delta**: 1542/12819 aciertos (12%)
 
 ---
 
@@ -303,7 +303,7 @@ El sistema opera en estado NARANJA (pre-escalamiento). El sistema está en FASE 
 
 ### Checklist de publicación
 
-- [x] Datos ingestados completos (332 ciclos)
+- [x] Datos ingestados completos (333 ciclos)
 - [x] Ciclo validado
 - [x] Auditoría sincronizada
 - [x] Cálculo de percentiles actualizado
@@ -313,4 +313,4 @@ El sistema opera en estado NARANJA (pre-escalamiento). El sistema está en FASE 
 - [x] Nota metodológica incluida
 
 ---
-*Sentinel Omega · Fractal Core Research · reporte ejecutivo 1.0-omega · generado 2026-12-19 07:40 UTC*
+*Sentinel Omega · Fractal Core Research · reporte ejecutivo 1.0-omega · generado 2026-12-19 13:59 UTC*

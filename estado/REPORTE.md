@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-12-19 07:40 UTC (01:40 UTC-6)
+**Generado:** 2026-12-19 13:59 UTC (07:59 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -14,7 +14,7 @@
 | Consenso de los 6 bots | NO_SIGNAL (0%) | evaluando |
 | Muro de los 5 frentes | 3/5 activos | 🚨 **BREACH** — varios dominios alterados a la vez |
 | Precursores detectados | 3 | ["SILENT_TRIGGER", "SEISMIC_CLUSTER", "TSUNAMI"] |
-| Hora de la medición | 2026-12-19 07:40 UTC | |
+| Hora de la medición | 2026-12-19 13:59 UTC | |
 
 ## 🚦 Semáforo — reglas fijas del nivel de riesgo
 
@@ -36,9 +36,9 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 6.8 | 8.7 | 9.9 | 21.4 | P2 |
-| Muro de los 5 | 3 | 1.8 | 1.9 | 3 | P100 |
-| Silent Trigger | activo | 61% ciclos | 59% ciclos | — | — |
+| Fantasma | 6.8 | 8.5 | 9.9 | 21.4 | P2 |
+| Muro de los 5 | 3 | 1.9 | 1.9 | 3 | P100 |
+| Silent Trigger | activo | 67% ciclos | 60% ciclos | — | — |
 | Asertividad viva | 23% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
@@ -81,9 +81,9 @@
 |---|---|---|---|---|
 | **95%** `▓▓▓▓▓` | SISMO_M5 | **GeoBat Rivera Plate Deep** (20.5, -107.5) · nodo 125 | 121 | ~8 días |
 | **94%** `▓▓▓▓▓` | SISMO_M7 | **San Andreas S** (33.9, -116.5) · nodo 18 | 6 | ~12 días |
-| **93%** `▓▓▓▓▓` | SISMO_M6 | **GeoBat Rivera Plate Deep** (20.5, -107.5) · nodo 125 | 7 | ~9 días |
-| **88%** `▓▓▓▓░` | SISMO_M5 | **Islandia Rift** (65.0, -18.0) · nodo 36 | 177 | ~8 días |
-| **88%** `▓▓▓▓░` | SISMO_M5 | **GeoBat Sumatra Hidrotermal** (1.0, 98.0) · nodo 109 | 27 | ~8 días |
+| **92%** `▓▓▓▓▓` | SISMO_M6 | **GeoBat Rivera Plate Deep** (20.5, -107.5) · nodo 125 | 7 | ~9 días |
+| **89%** `▓▓▓▓░` | SISMO_M5 | **Islandia Rift** (65.0, -18.0) · nodo 36 | 177 | ~8 días |
+| **87%** `▓▓▓▓░` | SISMO_M5 | **GeoBat Turquía Geotermal** (38.5, 29.0) · nodo 120 | 240 | ~8 días |
 
 *SISMO_M5 / M6 / M7 = sismo de magnitud 5+, 6+ o 7+. La zona es el punto de la malla global UVG-125 donde se aprendió la firma (nombre y coordenadas lat, lon); los nodos 'Ghost' son puntos teóricos de la malla sin estación física encima.*
 
@@ -126,7 +126,7 @@
 | delta | 380 | 15,727 | 0.78 `▓▓▓░░░` |
 | omega | 360 | 179,235 | 0.30 `▓░░░░░` |
 | padre | 2,249 | 49,001 | 0.30 `▓░░░░░` |
-| alfa2 | _en vivo · 19 ciclos · 3822 pases observados_ | — | 0.30 `▓░░░░░` |
+| alfa2 | _en vivo · 20 ciclos · 4026 pases observados_ | — | 0.30 `▓░░░░░` |
 | jupiter | _en vivo · atención colectiva_ | — | 0.30 `▓░░░░░` |
 
 ## 🎯 Asertividad — ¿qué tan bien le ha ido?
@@ -310,7 +310,7 @@
 - ACIERTO — avisó y el evento ocurrió: 2,599
 - FALLO — el evento ocurrió sin aviso (lo más castigado): 8,884
 - FALSO POSITIVO — avisó y no pasó nada: 2
-- PENDIENTE — ventana de 72h aún abierta: 176
+- PENDIENTE — ventana de 72h aún abierta: 184
 
 **Bitácora de entrenamiento (reconocimiento/backtest/trasfondo — no puntúa):**
 - ACIERTO: 222,966
@@ -325,7 +325,7 @@
 | Versión del modelo | 2.5.0-shadow-node | — | — |
 | Asertividad viva | 22.6% | — | — |
 | Aciertos / Fallos (vivos) | 2,599 / 8,884 | — | — aciertos |
-| Pendientes de auditoría | 176 | — | — |
+| Pendientes de auditoría | 184 | — | — |
 | Pesos de bots | alfa1 0.30, alfa2 0.30, beta1 0.30, beta2 0.30, delta 0.78, jupiter 0.30, omega 0.30, padre 0.30 | — | primera bitácora |
 
 
@@ -337,12 +337,12 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Aciertos** | 1583 |
-| **Fallos** | 6009 |
+| **Aciertos** | 1580 |
+| **Fallos** | 6004 |
 | **Falsos positivos** | 0 |
-| **Tasa de acierto** | 20.9% `▓▓▓░░░░░░░░░` |
-| **Predicciones auditadas** | 7592 |
-| **Pendientes (ventana abierta)** | 176 |
+| **Tasa de acierto** | 20.8% `▓▓░░░░░░░░░░` |
+| **Predicciones auditadas** | 7584 |
+| **Pendientes (ventana abierta)** | 184 |
 
 _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún no se sabe si aciertan._
 
@@ -350,14 +350,14 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 
 | Bot | Aciertos | Tasa | Confianza | Ventana declarada (h) |
 |-----|----------|------|-----------|------------------------|
-| omega | 442/1249 | 35% `▓▓▓░░░░░` | 0.37 | 9.1 |
-| beta1 | 380/1249 | 30% `▓▓░░░░░░` | 0.32 | 9.1 |
-| padre | 290/1249 | 23% `▓▓░░░░░░` | 0.23 | 9.1 |
-| alfa1 | 250/1249 | 20% `▓▓░░░░░░` | 0.21 | 9.1 |
-| delta | 187/1249 | 15% `▓░░░░░░░` | 0.13 | 9.1 |
-| beta2 | 32/1249 | 3% `░░░░░░░░` | 0.03 | 9.1 |
-| jupiter | 2/49 | 4% `░░░░░░░░` | 0.21 | 232.4 |
-| alfa2 | 0/49 | 0% `░░░░░░░░` | 0.30 | 232.4 |
+| omega | 442/1248 | 35% `▓▓▓░░░░░` | 0.37 | 9.0 |
+| beta1 | 380/1248 | 30% `▓▓░░░░░░` | 0.32 | 9.0 |
+| padre | 289/1248 | 23% `▓▓░░░░░░` | 0.23 | 9.0 |
+| alfa1 | 250/1248 | 20% `▓▓░░░░░░` | 0.21 | 9.0 |
+| delta | 186/1248 | 15% `▓░░░░░░░` | 0.13 | 9.0 |
+| beta2 | 32/1248 | 3% `░░░░░░░░` | 0.03 | 9.0 |
+| jupiter | 1/48 | 2% `░░░░░░░░` | 0.21 | 232.8 |
+| alfa2 | 0/48 | 0% `░░░░░░░░` | 0.30 | 232.8 |
 
 ### 🎯 Eventos Predichos Correctamente (más recientes primero)
 
@@ -451,9 +451,9 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 - **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
 - **Fase:** trasfondo
 
-_... y 1573 aciertos más en los últimos 30 días_
+_... y 1570 aciertos más en los últimos 30 días_
 
 ---
 *Todos los datos provienen de fuentes públicas oficiales (NOAA, USGS, NASA, ESA). Nada aquí es un pronóstico oficial de protección civil: es investigación de precursores en curso.*
 
-*Ciclos totales: 332 · Sentinel Omega · Fractal Core Research*
+*Ciclos totales: 333 · Sentinel Omega · Fractal Core Research*
