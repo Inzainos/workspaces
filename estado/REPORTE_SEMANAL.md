@@ -1,16 +1,16 @@
 # 📅 Reporte semanal — Sentinel Omega
-*Generado 2026-12-14 01:55 hora MX — ventana 7 días*
+*Generado 2026-12-20 15:38 hora MX — ventana 7 días*
 
 ## Resumen
-- Ciclos corridos: **13**
-- Fantasma medio del periodo: **10.1**
-- Fantasma máximo: **13.9**
-- Breaches del Muro: **0**
+- Ciclos corridos: **24**
+- Fantasma medio del periodo: **8.9**
+- Fantasma máximo: **11.3**
+- Breaches del Muro: **10**
 - Asertividad viva del periodo: **—** (n=0 resueltas)
 
 ## Cimática
-- Patrones `general`: 752 (frecuencia máx 10)
-- Patrones `nodo`: 2191 (frecuencia máx 15)
+- Patrones `general`: 769 (frecuencia máx 10)
+- Patrones `nodo`: 2234 (frecuencia máx 15)
 
 | Patrón | Ámbito | Evento asociado | Frecuencia |
 |---|---|---|---:|
@@ -27,28 +27,7 @@
 
 ## ✅ Aciertos — Últimos 7 días
 
-| Métrica | Valor |
-|---------|-------|
-| **Aciertos** | 378 |
-| **Fallos** | 1422 |
-| **Falsos positivos** | 0 |
-| **Tasa de acierto** | 21.0% `▓▓▓░░░░░░░░░` |
-| **Total predicciones** | 1800 |
-
-![Distribución de veredictos](graficas/aciertos_7d_pastel.png)
-
-### 🤖 Desempeño por Bot
-
-| Bot | Aciertos | Tasa | Confianza | Ventana declarada |
-|-----|----------|------|-----------|--------------------|
-| omega | 109/300 | 36% `▓▓▓░░░░░` | 0.36 | 0.0h |
-| beta1 | 96/300 | 32% `▓▓▓░░░░░` | 0.32 | 0.0h |
-| padre | 70/300 | 23% `▓▓░░░░░░` | 0.23 | 0.0h |
-| alfa1 | 61/300 | 20% `▓▓░░░░░░` | 0.20 | 0.0h |
-| delta | 34/300 | 11% `▓░░░░░░░` | 0.11 | 0.0h |
-| beta2 | 8/300 | 3% `░░░░░░░░` | 0.03 | 0.0h |
-
-![Desempeño por bot](graficas/aciertos_7d_barras.png)
+**No hay predicciones auditadas en este período.**
 
 ![Fantasma medio diario](graficas/semanal_fantasma.png)
 ![Alertas por día](graficas/semanal_alertas.png)
