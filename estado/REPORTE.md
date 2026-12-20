@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-12-19 22:54 UTC (16:54 UTC-6)
+**Generado:** 2026-12-20 04:31 UTC (22:31 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -10,11 +10,11 @@
 
 | Métrica | Valor | Lectura |
 |---|---|---|
-| Fantasma | 🟡 **7.7** `▓░░░░░░░░░` | actividad moderada |
+| Fantasma | 🟡 **8.0** `▓░░░░░░░░░` | actividad moderada |
 | Consenso de los 6 bots | NO_SIGNAL (0%) | evaluando |
-| Muro de los 5 frentes | 2/5 activos | estable — sin convergencia crítica |
-| Precursores detectados | 2 | ["SEISMIC_CLUSTER", "TSUNAMI"] |
-| Hora de la medición | 2026-12-19 22:54 UTC | |
+| Muro de los 5 frentes | 3/5 activos | 🚨 **BREACH** — varios dominios alterados a la vez |
+| Precursores detectados | 3 | ["SILENT_TRIGGER", "SEISMIC_CLUSTER", "TSUNAMI"] |
+| Hora de la medición | 2026-12-20 04:31 UTC | |
 
 ## 🚦 Semáforo — reglas fijas del nivel de riesgo
 
@@ -23,12 +23,12 @@
 | Nivel | Regla (se evalúa de abajo hacia arriba) | Acción interna |
 |---|---|---|
 | 🔴 ROJO | Muro ≥3/5 (breach) **y** Fantasma ≥30 | Escalamiento interno |
-| 🟠 NARANJA | Muro ≥3/5 (breach) **o** (Fantasma ≥15 y firma ≥85%) | Revisión manual inmediata |
-| ➡ 🟡 AMARILLO | Fantasma 5–15 **o** firma ≥80% | Vigilancia reforzada |
+| ➡ 🟠 NARANJA | Muro ≥3/5 (breach) **o** (Fantasma ≥15 y firma ≥85%) | Revisión manual inmediata |
+| 🟡 AMARILLO | Fantasma 5–15 **o** firma ≥80% | Vigilancia reforzada |
 | 🔵 AZUL | Fantasma <5 con detecciones o muros 1–2 | Seguimiento ampliado |
 | 🟢 VERDE | Fantasma <5, muro 0/5, sin firmas ≥80% | Monitoreo base |
 
-**Nivel del corte: 🟡 AMARILLO** — con Fantasma 7.7, muro 2/5 y firma máxima 95%.
+**Nivel del corte: 🟠 NARANJA** — con Fantasma 8.0, muro 3/5 (breach) y firma máxima 91%.
 
 ## 📈 Operación reciente — hoy vs cómo solía estar
 
@@ -36,9 +36,9 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 7.7 | 8.4 | 9.8 | 21.4 | P15 |
-| Muro de los 5 | 2 | 2.0 | 2.0 | 3 | P65 |
-| Silent Trigger | inactivo | 65% ciclos | 60% ciclos | — | — |
+| Fantasma | 8.0 | 8.3 | 9.7 | 21.4 | P25 |
+| Muro de los 5 | 3 | 2.0 | 2.0 | 3 | P100 |
+| Silent Trigger | activo | 65% ciclos | 60% ciclos | — | — |
 | Asertividad viva | 23% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
@@ -66,9 +66,9 @@
 |---|---|---|
 | Tsunami / Maremoto | 70% `▓▓▓▓░` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
+| Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
 | Tsunami / Maremoto | 70% `▓▓▓▓░` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
-| Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
 | Tsunami / Maremoto | 70% `▓▓▓▓░` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
 | Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
@@ -79,11 +79,11 @@
 
 | Parecido | Precedió a | Zona (nodo de la malla) | Veces vista | Suele avisar con |
 |---|---|---|---|---|
-| **95%** `▓▓▓▓▓` | SISMO_M5 | **GeoBat Rivera Plate Deep** (20.5, -107.5) · nodo 125 | 121 | ~8 días |
-| **94%** `▓▓▓▓▓` | SISMO_M7 | **San Andreas S** (33.9, -116.5) · nodo 18 | 6 | ~12 días |
-| **93%** `▓▓▓▓▓` | SISMO_M6 | **GeoBat Rivera Plate Deep** (20.5, -107.5) · nodo 125 | 7 | ~9 días |
-| **88%** `▓▓▓▓░` | SISMO_M5 | **Islandia Rift** (65.0, -18.0) · nodo 36 | 177 | ~8 días |
-| **88%** `▓▓▓▓░` | SISMO_M5 | **GeoBat Sumatra Hidrotermal** (1.0, 98.0) · nodo 109 | 27 | ~8 días |
+| **91%** `▓▓▓▓▓` | SISMO_M6 | **Grecia Helénica** (37.0, 22.0) · nodo 35 | 30 | ~9 días |
+| **91%** `▓▓▓▓▓` | SISMO_M5 | **Grecia Helénica** (37.0, 22.0) · nodo 35 | 175 | ~8 días |
+| **88%** `▓▓▓▓░` | SISMO_M6 | **Ghost Perú-Chile** (-18.0, -72.0) · nodo 60 | 22 | ~9 días |
+| **87%** `▓▓▓▓░` | SISMO_M5 | **GeoBat Turquía Geotermal** (38.5, 29.0) · nodo 120 | 240 | ~8 días |
+| **87%** `▓▓▓▓░` | SISMO_M5 | **Islandia Rift** (65.0, -18.0) · nodo 36 | 177 | ~8 días |
 
 *SISMO_M5 / M6 / M7 = sismo de magnitud 5+, 6+ o 7+. La zona es el punto de la malla global UVG-125 donde se aprendió la firma (nombre y coordenadas lat, lon); los nodos 'Ghost' son puntos teóricos de la malla sin estación física encima.*
 
@@ -126,7 +126,7 @@
 | delta | 380 | 15,727 | 0.80 `▓▓▓░░░` |
 | omega | 360 | 179,235 | 0.30 `▓░░░░░` |
 | padre | 2,249 | 49,001 | 0.30 `▓░░░░░` |
-| alfa2 | _en vivo · 22 ciclos · 4434 pases observados_ | — | 0.30 `▓░░░░░` |
+| alfa2 | _en vivo · 23 ciclos · 4644 pases observados_ | — | 0.30 `▓░░░░░` |
 | jupiter | _en vivo · atención colectiva_ | — | 0.30 `▓░░░░░` |
 
 ## 🎯 Asertividad — ¿qué tan bien le ha ido?
@@ -310,7 +310,7 @@
 - ACIERTO — avisó y el evento ocurrió: 2,600
 - FALLO — el evento ocurrió sin aviso (lo más castigado): 8,891
 - FALSO POSITIVO — avisó y no pasó nada: 2
-- PENDIENTE — ventana de 72h aún abierta: 192
+- PENDIENTE — ventana de 72h aún abierta: 200
 
 **Bitácora de entrenamiento (reconocimiento/backtest/trasfondo — no puntúa):**
 - ACIERTO: 222,966
@@ -325,7 +325,7 @@
 | Versión del modelo | 2.5.0-shadow-node | — | — |
 | Asertividad viva | 22.6% | — | — |
 | Aciertos / Fallos (vivos) | 2,600 / 8,891 | — | — aciertos |
-| Pendientes de auditoría | 192 | — | — |
+| Pendientes de auditoría | 200 | — | — |
 | Pesos de bots | alfa1 0.30, alfa2 0.30, beta1 0.30, beta2 0.30, delta 0.80, jupiter 0.30, omega 0.30, padre 0.30 | — | primera bitácora |
 
 
@@ -337,12 +337,12 @@
 
 | Métrica | Valor |
 |---------|-------|
-| **Aciertos** | 1580 |
-| **Fallos** | 6004 |
+| **Aciertos** | 1579 |
+| **Fallos** | 5997 |
 | **Falsos positivos** | 0 |
-| **Tasa de acierto** | 20.8% `▓▓░░░░░░░░░░` |
-| **Predicciones auditadas** | 7584 |
-| **Pendientes (ventana abierta)** | 192 |
+| **Tasa de acierto** | 20.8% `▓▓▓░░░░░░░░░` |
+| **Predicciones auditadas** | 7576 |
+| **Pendientes (ventana abierta)** | 200 |
 
 _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún no se sabe si aciertan._
 
@@ -350,14 +350,14 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 
 | Bot | Aciertos | Tasa | Confianza | Ventana declarada (h) |
 |-----|----------|------|-----------|------------------------|
-| omega | 442/1248 | 35% `▓▓▓░░░░░` | 0.37 | 9.0 |
-| beta1 | 380/1248 | 30% `▓▓░░░░░░` | 0.32 | 9.0 |
-| padre | 289/1248 | 23% `▓▓░░░░░░` | 0.23 | 9.0 |
-| alfa1 | 250/1248 | 20% `▓▓░░░░░░` | 0.21 | 9.0 |
-| delta | 186/1248 | 15% `▓░░░░░░░` | 0.13 | 9.0 |
-| beta2 | 32/1248 | 3% `░░░░░░░░` | 0.03 | 9.0 |
-| jupiter | 1/48 | 2% `░░░░░░░░` | 0.21 | 234.0 |
-| alfa2 | 0/48 | 0% `░░░░░░░░` | 0.30 | 234.0 |
+| omega | 442/1247 | 35% `▓▓▓░░░░░` | 0.37 | 8.8 |
+| beta1 | 380/1247 | 30% `▓▓░░░░░░` | 0.32 | 8.8 |
+| padre | 289/1247 | 23% `▓▓░░░░░░` | 0.23 | 8.8 |
+| alfa1 | 250/1247 | 20% `▓▓░░░░░░` | 0.21 | 8.8 |
+| delta | 185/1247 | 15% `▓░░░░░░░` | 0.13 | 8.8 |
+| beta2 | 32/1247 | 3% `░░░░░░░░` | 0.03 | 8.8 |
+| jupiter | 1/47 | 2% `░░░░░░░░` | 0.21 | 234.3 |
+| alfa2 | 0/47 | 0% `░░░░░░░░` | 0.30 | 234.3 |
 
 ### 🎯 Eventos Predichos Correctamente (más recientes primero)
 
@@ -451,9 +451,9 @@ _La tasa se calcula solo sobre lo que el Juez ya resolvió; las pendientes aún 
 - **Confianza:** 100.0% `▓▓▓▓▓▓▓▓▓▓`
 - **Fase:** trasfondo
 
-_... y 1570 aciertos más en los últimos 30 días_
+_... y 1569 aciertos más en los últimos 30 días_
 
 ---
 *Todos los datos provienen de fuentes públicas oficiales (NOAA, USGS, NASA, ESA). Nada aquí es un pronóstico oficial de protección civil: es investigación de precursores en curso.*
 
-*Ciclos totales: 335 · Sentinel Omega · Fractal Core Research*
+*Ciclos totales: 336 · Sentinel Omega · Fractal Core Research*
