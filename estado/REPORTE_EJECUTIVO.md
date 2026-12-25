@@ -5,8 +5,8 @@
 **Sistema:** Sentinel Omega  
 **Versión del modelo:** 2.5.0-shadow-node  
 **Versión del reporte:** 1.0-omega  
-**Ciclo total:** 335  
-**Fecha de generación:** 2026-12-25 00:01 UTC / 2026-12-24 18:01 UTC-6  
+**Ciclo total:** 337  
+**Fecha de generación:** 2026-12-25 13:27 UTC / 2026-12-25 07:27 UTC-6  
 **Ventana analizada:** 2026-12-11 a 2026-12-25  
 **Fuentes activas:** NOAA / USGS / NASA / ESA / Tomsk / IERS / OpenWeatherMap / Yahoo Finance  
 **Estado ejecutivo del sistema:** AMARILLO  
@@ -18,20 +18,20 @@
 
 ## 1. Lectura en 60 segundos
 
-**Estado actual:** Fantasma en 14.4 (actividad moderada), 2/5 frentes del Muro activos. La memoria reconoce el momento con hasta 93% de parecido a vísperas de SISMO_M5.  
+**Estado actual:** Fantasma en 12.8 (actividad moderada), 2/5 frentes del Muro activos. La memoria reconoce el momento con hasta 94% de parecido a vísperas de SISMO_M6.  
 **Nivel de riesgo operativo:** AMARILLO porque firma consolidada con parecido alto.  
-**Ventana de atención sugerida:** 2026-12-29 a 2027-01-06.  
+**Ventana de atención sugerida:** 2026-12-31 a 2027-01-06.  
 **Acción recomendada:** REVISAR.
 
 ### Indicadores clave
 
 | Indicador | Valor | Umbral | Estado | Lectura rápida |
 |---|---:|---:|---|---|
-| Fantasma | 14.4 | 30 (CRITICAL) | AMARILLO | actividad moderada |
-| Consenso de bots | 18% | 60% | sin consenso | WATCH |
+| Fantasma | 12.8 | 30 (CRITICAL) | AMARILLO | actividad moderada |
+| Consenso de bots | 0% | 60% | sin consenso | NO_SIGNAL |
 | Muro de los 5 | 2/5 | 3/5 | estable | sin convergencia crítica |
 | Precursores activos | 2 | 2 | elevado | señales individuales del escáner |
-| Auditoría pendiente | 280 | — | ventanas de 72h abiertas | el Juez las resuelve contra USGS |
+| Auditoría pendiente | 288 | — | ventanas de 72h abiertas | el Juez las resuelve contra USGS |
 
 ---
 
@@ -59,8 +59,8 @@ El sistema está en FASE DE CARGA: actividad por encima del fondo sin convergenc
 
 | Variable | Ciclo actual | Ciclo previo | Cambio absoluto | Cambio relativo | Lectura |
 |---|---:|---:|---:|---:|---|
-| Fantasma | 14.4 | 14.1 | +0.3 | +2% | sube |
-| Consenso | 0.18 | 0.17 | +0.01 | +5% | sube |
+| Fantasma | 12.8 | 13.1 | -0.3 | -3% | baja |
+| Consenso | 0.00 | 0.00 | +0.00 | — | estable |
 | Muro de los 5 | 2 | 2 | +0 | +0% | estable |
 | Precursores | 2 | 2 | +0 | +0% | estable |
 | Asertividad viva | 22.6% | — | — | — | acumulándose |
@@ -77,16 +77,16 @@ El sistema está CONSISTENTE con el corte previo.
 
 | Métrica | Actual | Promedio 7d | Promedio 30d | Máximo 30d | Mínimo 30d | Percentil actual |
 |---|---:|---:|---:|---:|---:|---:|
-| Fantasma | 14.4 | 8.3 | 9.3 | 21.4 | 6.6 | P91 |
-| Muro de los 5 | 2 | — | 2.3 | 3 | 1 | P55 |
+| Fantasma | 12.8 | 8.6 | 9.5 | 21.4 | 6.6 | P85 |
+| Muro de los 5 | 2 | — | 2.3 | 3 | 1 | P57 |
 | Silent Trigger | inactivo | — | — | — | — | — |
-| Consenso | 18% | — | — | — | — | — |
+| Consenso | 0% | — | — | — | — | — |
 
 ### Ventana de atención sugerida
 
-**Ventana primaria:** 2026-12-29 a 2027-01-06  
-**Ventana extendida:** hasta 2027-01-10  
-**Base de la estimación:** MURO DE LAGS (SISMO_M5, SISMO_M6)
+**Ventana primaria:** 2026-12-31 a 2027-01-06  
+**Ventana extendida:** hasta 2027-01-12  
+**Base de la estimación:** MURO DE LAGS (SISMO_M5, SISMO_M6, SISMO_M7)
 
 La ventana viene del lag histórico de las firmas coincidentes (cuánto suelen tardar los eventos tras verse el patrón). La lectura se invalida si las firmas dejan de coincidir en los próximos ciclos o si el fantasma regresa a fondo sostenido.
 
@@ -98,21 +98,20 @@ La ventana viene del lag histórico de las firmas coincidentes (cuánto suelen t
 
 | Prioridad | Nodo / Zona | Tipo de evento | Parecido | Veces vista | Aviso típico | Estado del nodo |
 |---|---|---|---:|---:|---|---|
-| 1 | GeoBat Sumatra Hidrotermal (1.0, 98.0) | SISMO_M5 | 93% | 27 | ~8 días | real |
-| 2 | Islandia Rift (65.0, -18.0) | SISMO_M5 | 91% | 177 | ~8 días | real |
-| 3 | Baja California Sur (24.1, -110.0) | SISMO_M6 | 90% | 6 | ~9 días | real |
-| 4 | San Andreas S (33.9, -116.5) | SISMO_M7 | 88% | 6 | ~12 días | real |
-| 5 | Grecia Helénica (37.0, 22.0) | SISMO_M6 | 88% | 30 | ~9 días | real |
+| 1 | Grecia Helénica (37.0, 22.0) | SISMO_M6 | 94% | 30 | ~9 días | real |
+| 2 | San Andreas S (33.9, -116.5) | SISMO_M7 | 92% | 6 | ~12 días | real |
+| 3 | GeoBat Turquía Geotermal (38.5, 29.0) | SISMO_M5 | 91% | 240 | ~8 días | real |
+| 4 | Grecia Helénica (37.0, 22.0) | SISMO_M5 | 90% | 394 | ~8 días | real |
+| 5 | GeoBat Sumatra Hidrotermal (1.0, 98.0) | SISMO_M5 | 90% | 130 | ~8 días | real |
 
 ### Lectura regional
 
 | Región | Nodos activos o coincidentes | Intensidad relativa | Comentario operativo |
 |---|---|---|---|
-| Indonesia | 1 | ALTA | parecido máx 93% |
-| Atlantic | 1 | ALTA | parecido máx 91% |
-| Mexico | 1 | ALTA | parecido máx 90% |
-| California | 1 | ALTA | parecido máx 88% |
-| Europe | 1 | ALTA | parecido máx 88% |
+| Europe | 2 | ALTA | parecido máx 94% |
+| California | 1 | ALTA | parecido máx 92% |
+| Turkey | 1 | ALTA | parecido máx 91% |
+| Indonesia | 1 | ALTA | parecido máx 90% |
 
 ---
 
@@ -147,11 +146,11 @@ Las señales muestran una MEZCLA HÍBRIDA sin un régimen dominante claro; se re
 
 | Ranking | Firma | Evento | Nodo | Parecido | Veces vista | Lead time | Fortaleza |
 |---|---|---|---|---:|---:|---|---|
-| 1 | #3383 | SISMO_M5 | GeoBat Sumatra Hidrotermal | 93% | 27 | ~8d | MEDIA |
-| 2 | #2558 | SISMO_M5 | Islandia Rift | 91% | 177 | ~8d | ALTA |
-| 3 | #3336 | SISMO_M6 | Baja California Sur | 90% | 6 | ~9d | BAJA |
-| 4 | #2766 | SISMO_M7 | San Andreas S | 88% | 6 | — | BAJA |
-| 5 | #2477 | SISMO_M6 | Grecia Helénica | 88% | 30 | — | MEDIA |
+| 1 | #2477 | SISMO_M6 | Grecia Helénica | 94% | 30 | ~9d | MEDIA |
+| 2 | #2766 | SISMO_M7 | San Andreas S | 92% | 6 | ~12d | BAJA |
+| 3 | #2414 | SISMO_M5 | GeoBat Turquía Geotermal | 91% | 240 | ~8d | ALTA |
+| 4 | #2256 | SISMO_M5 | Grecia Helénica | 90% | 394 | — | ALTA |
+| 5 | #2862 | SISMO_M5 | GeoBat Sumatra Hidrotermal | 90% | 130 | — | ALTA |
 
 ### Lectura de memoria
 
@@ -179,7 +178,7 @@ La memoria reconoce un patrón ROBUSTO: al menos una firma consolidada con cient
 | beta1 | 98.1% | 99.5% | +0.5% | 0.30 | 494 | el latido Schumann — generaliza |
 | alfa2 | 3.0% | — | — | 0.30 | 0 | memoria satelital acumulándose en vivo |
 | beta2 | 95.2% | 49.9% | +48.1% | 0.30 | 467 | desgasificación — sesgo alto, en disciplina |
-| delta | 94.4% | 88.3% | +11.7% | 0.69 | 380 | humor de los mercados |
+| delta | 94.4% | 88.3% | +11.7% | 0.70 | 380 | humor de los mercados |
 | jupiter | 11.4% | — | — | 0.30 | 0 | atención colectiva sobre tormentas solares — en vivo |
 | omega | 99.4% | 99.8% | +0.2% | 0.30 | 360 | ritmo cósmico — recién mapeado, memoria creciendo |
 | padre | 97.4% | 99.5% | +0.5% | 0.30 | 2,249 | árbitro — decisión real sólida |
@@ -188,9 +187,9 @@ La memoria reconoce un patrón ROBUSTO: al menos una firma consolidada con cient
 
 | Tipo | Conteo | Variación vs ciclo previo | Impacto |
 |---|---:|---:|---|
-| Aciertos | 2,608 | — | asertividad viva |
-| Fallos | 8,947 | — | castigo asimétrico aplicado |
-| Pendientes | 280 | — | ventanas de 72h abiertas |
+| Aciertos | 2,609 | — | asertividad viva |
+| Fallos | 8,954 | — | castigo asimétrico aplicado |
+| Pendientes | 288 | — | ventanas de 72h abiertas |
 
 El patrón de fallos sugiere revisar la sensibilidad del consenso (posible sub-alerta) y el sesgo de nodos con poca memoria.
 
@@ -265,7 +264,7 @@ Sentinel Omega trabaja en ventanas de DÍAS (anticipación estadística de precu
 
 ## 12. Cierre ejecutivo
 
-El sistema opera en estado AMARILLO (vigilancia reforzada). El sistema está en FASE DE CARGA: actividad por encima del fondo sin convergencia crítica completa. La ventana de atención sugerida va del 2026-12-29 al 2027-01-06, basada en MURO DE LAGS (SISMO_M5, SISMO_M6). La memoria total es de 4,064 firmas en 6 bots (Omega ya integrado al entrenamiento con su dominio de ritmo cósmico), con 280 avisos pendientes de auditoría. La decisión operativa actual es REVISAR: elevar la revisión manual de los nodos coincidentes y vigilar la ventana señalada.
+El sistema opera en estado AMARILLO (vigilancia reforzada). El sistema está en FASE DE CARGA: actividad por encima del fondo sin convergencia crítica completa. La ventana de atención sugerida va del 2026-12-31 al 2027-01-06, basada en MURO DE LAGS (SISMO_M5, SISMO_M6, SISMO_M7). La memoria total es de 4,064 firmas en 6 bots (Omega ya integrado al entrenamiento con su dominio de ritmo cósmico), con 288 avisos pendientes de auditoría. La decisión operativa actual es REVISAR: elevar la revisión manual de los nodos coincidentes y vigilar la ventana señalada.
 
 ---
 
@@ -273,16 +272,16 @@ El sistema opera en estado AMARILLO (vigilancia reforzada). El sistema está en 
 
 | Métrica | Valor |
 |---------|-------|
-| Aciertos | 14694 |
-| Fallos | 57410 |
+| Aciertos | 14301 |
+| Fallos | 55955 |
 | Tasa de acierto | 20.4% |
-| Total predicciones auditadas | 72104 |
+| Total predicciones auditadas | 70256 |
 
-- **omega**: 4327/11863 aciertos (36%)
-- **beta1**: 3501/11863 aciertos (30%)
-- **padre**: 2492/11863 aciertos (21%)
-- **alfa1**: 2327/11863 aciertos (20%)
-- **delta**: 1438/11863 aciertos (12%)
+- **omega**: 4210/11557 aciertos (36%)
+- **beta1**: 3406/11557 aciertos (29%)
+- **padre**: 2426/11557 aciertos (21%)
+- **alfa1**: 2266/11557 aciertos (20%)
+- **delta**: 1401/11557 aciertos (12%)
 
 ---
 
@@ -303,7 +302,7 @@ El sistema opera en estado AMARILLO (vigilancia reforzada). El sistema está en 
 
 ### Checklist de publicación
 
-- [x] Datos ingestados completos (335 ciclos)
+- [x] Datos ingestados completos (337 ciclos)
 - [x] Ciclo validado
 - [x] Auditoría sincronizada
 - [x] Cálculo de percentiles actualizado
@@ -313,4 +312,4 @@ El sistema opera en estado AMARILLO (vigilancia reforzada). El sistema está en 
 - [x] Nota metodológica incluida
 
 ---
-*Sentinel Omega · Fractal Core Research · reporte ejecutivo 1.0-omega · generado 2026-12-25 00:01 UTC*
+*Sentinel Omega · Fractal Core Research · reporte ejecutivo 1.0-omega · generado 2026-12-25 13:27 UTC*
