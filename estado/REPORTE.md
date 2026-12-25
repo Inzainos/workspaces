@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-12-25 00:01 UTC (18:01 UTC-6)
+**Generado:** 2026-12-25 05:28 UTC (23:28 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -10,11 +10,11 @@
 
 | Métrica | Valor | Lectura |
 |---|---|---|
-| Fantasma | 🟡 **14.4** `▓▓░░░░░░░░` | actividad moderada |
-| Consenso de los 6 bots | WATCH (18%) | sin acuerdo suficiente para alertar |
+| Fantasma | 🟡 **13.1** `▓▓░░░░░░░░` | actividad moderada |
+| Consenso de los 6 bots | NO_SIGNAL (0%) | evaluando |
 | Muro de los 5 frentes | 2/5 activos | estable — sin convergencia crítica |
 | Precursores detectados | 2 | ["SEISMIC_CLUSTER", "TSUNAMI"] |
-| Hora de la medición | 2026-12-25 00:01 UTC | |
+| Hora de la medición | 2026-12-25 05:28 UTC | |
 
 ## 🚦 Semáforo — reglas fijas del nivel de riesgo
 
@@ -28,7 +28,7 @@
 | 🔵 AZUL | Fantasma <5 con detecciones o muros 1–2 | Seguimiento ampliado |
 | 🟢 VERDE | Fantasma <5, muro 0/5, sin firmas ≥80% | Monitoreo base |
 
-**Nivel del corte: 🟡 AMARILLO** — con Fantasma 14.4, muro 2/5 y firma máxima 93%.
+**Nivel del corte: 🟡 AMARILLO** — con Fantasma 13.1, muro 2/5 y firma máxima 93%.
 
 ## 📈 Operación reciente — hoy vs cómo solía estar
 
@@ -36,9 +36,9 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 14.4 | 8.3 | 9.6 | 21.4 | P92 |
-| Muro de los 5 | 2 | 2.5 | 2.3 | 3 | P55 |
-| Silent Trigger | inactivo | 61% ciclos | 59% ciclos | — | — |
+| Fantasma | 13.1 | 8.5 | 9.7 | 21.4 | P88 |
+| Muro de los 5 | 2 | 2.5 | 2.3 | 3 | P56 |
+| Silent Trigger | inactivo | 57% ciclos | 58% ciclos | — | — |
 | Asertividad viva | 23% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
@@ -49,7 +49,7 @@
 
 | Métrica | Valor |
 |---|---:|
-| Ventanas evaluadas (viva) | 11557 |
+| Ventanas evaluadas (viva) | 11565 |
 | Ventanas con evento real (tasa base) | 97% |
 | Asertividad del sistema | 23% |
 | **Ganancia** (sistema ÷ tasa base) | 0.23× |
@@ -79,11 +79,11 @@
 
 | Parecido | Precedió a | Zona (nodo de la malla) | Veces vista | Suele avisar con |
 |---|---|---|---|---|
-| **93%** `▓▓▓▓▓` | SISMO_M5 | **GeoBat Sumatra Hidrotermal** (1.0, 98.0) · nodo 109 | 27 | ~8 días |
-| **91%** `▓▓▓▓▓` | SISMO_M5 | **Islandia Rift** (65.0, -18.0) · nodo 36 | 177 | ~8 días |
-| **90%** `▓▓▓▓░` | SISMO_M6 | **Baja California Sur** (24.1, -110.0) · nodo 14 | 6 | ~9 días |
-| **88%** `▓▓▓▓░` | SISMO_M7 | **San Andreas S** (33.9, -116.5) · nodo 18 | 6 | ~12 días |
+| **93%** `▓▓▓▓▓` | SISMO_M5 | **Islandia Rift** (65.0, -18.0) · nodo 36 | 177 | ~8 días |
+| **90%** `▓▓▓▓▓` | SISMO_M6 | **Chiapas Subducción** (14.8, -92.5) · nodo 3 | 18 | ~9 días |
+| **90%** `▓▓▓▓░` | SISMO_M5 | **GeoBat Sumatra Hidrotermal** (1.0, 98.0) · nodo 109 | 27 | ~8 días |
 | **88%** `▓▓▓▓░` | SISMO_M6 | **Grecia Helénica** (37.0, 22.0) · nodo 35 | 30 | ~9 días |
+| **86%** `▓▓▓▓░` | SISMO_M6 | **Baja California Sur** (24.1, -110.0) · nodo 14 | 6 | ~9 días |
 
 *SISMO_M5 / M6 / M7 = sismo de magnitud 5+, 6+ o 7+. La zona es el punto de la malla global UVG-125 donde se aprendió la firma (nombre y coordenadas lat, lon); los nodos 'Ghost' son puntos teóricos de la malla sin estación física encima.*
 
@@ -123,10 +123,10 @@
 | alfa1 | 114 | 49,001 | 0.30 `▓░░░░░` |
 | beta1 | 494 | 49,001 | 0.30 `▓░░░░░` |
 | beta2 | 467 | 21,720 | 0.30 `▓░░░░░` |
-| delta | 380 | 15,727 | 0.69 `▓▓▓░░░` |
+| delta | 380 | 15,727 | 0.70 `▓▓▓░░░` |
 | omega | 360 | 179,235 | 0.30 `▓░░░░░` |
 | padre | 2,249 | 49,001 | 0.30 `▓░░░░░` |
-| alfa2 | _en vivo · 13 ciclos · 2709 pases observados_ | — | 0.30 `▓░░░░░` |
+| alfa2 | _en vivo · 14 ciclos · 2917 pases observados_ | — | 0.30 `▓░░░░░` |
 | jupiter | _en vivo · atención colectiva_ | — | 0.30 `▓░░░░░` |
 
 ## 🎯 Asertividad — ¿qué tan bien le ha ido?
@@ -147,9 +147,9 @@
 | alfa2 | 3.0% | 3.0% | — | 0.30 |
 | beta1 | 98.1% | 37.0% | — | 0.30 |
 | beta2 | 95.2% | 13.9% | — | 0.30 |
-| delta | 94.4% | 20.5% | — | 0.69 |
+| delta | 94.4% | 20.5% | — | 0.70 |
 | jupiter | 11.4% | 11.4% | — | 0.30 |
-| omega | 99.4% | 23.5% | — | 0.30 |
+| omega | 99.4% | 23.4% | — | 0.30 |
 | padre | 97.4% | 30.2% | — | 0.30 |
 
 *La histórica mide reconocimiento de patrones dentro de los mismos datos con que se entrenó (por eso es tan alta). La viva es la prueba honesta: predicciones a futuro calificadas contra la realidad.*
@@ -307,8 +307,8 @@
 > El Juez es un auditor que **nunca predice**: solo registra cada aviso de los bots y, cuando se cierra la ventana de 72 horas, lo compara contra el catálogo sísmico real (USGS) y dicta sentencia. Dejar pasar un evento castiga 10 veces más que una falsa alarma — preferimos un sistema nervioso a uno dormido. **Solo la fase viva puntúa asertividad**; el resto es bitácora de entrenamiento y no se mezcla.
 
 **Operación viva (lo que cuenta):**
-- ACIERTO — avisó y el evento ocurrió: 2,608
-- FALLO — el evento ocurrió sin aviso (lo más castigado): 8,947
+- ACIERTO — avisó y el evento ocurrió: 2,609
+- FALLO — el evento ocurrió sin aviso (lo más castigado): 8,954
 - FALSO POSITIVO — avisó y no pasó nada: 2
 - PENDIENTE — ventana de 72h aún abierta: 280
 
@@ -324,9 +324,9 @@
 |---|---|---|---|
 | Versión del modelo | 2.5.0-shadow-node | — | — |
 | Asertividad viva | 22.6% | — | — |
-| Aciertos / Fallos (vivos) | 2,608 / 8,947 | — | — aciertos |
+| Aciertos / Fallos (vivos) | 2,609 / 8,954 | — | — aciertos |
 | Pendientes de auditoría | 280 | — | — |
-| Pesos de bots | alfa1 0.30, alfa2 0.30, beta1 0.30, beta2 0.30, delta 0.69, jupiter 0.30, omega 0.30, padre 0.30 | — | primera bitácora |
+| Pesos de bots | alfa1 0.30, alfa2 0.30, beta1 0.30, beta2 0.30, delta 0.70, jupiter 0.30, omega 0.30, padre 0.30 | — | primera bitácora |
 
 
 ## ✅ Aciertos y Predicciones Correctas
@@ -456,4 +456,4 @@ _... y 1512 aciertos más en los últimos 30 días_
 ---
 *Todos los datos provienen de fuentes públicas oficiales (NOAA, USGS, NASA, ESA). Nada aquí es un pronóstico oficial de protección civil: es investigación de precursores en curso.*
 
-*Ciclos totales: 335 · Sentinel Omega · Fractal Core Research*
+*Ciclos totales: 336 · Sentinel Omega · Fractal Core Research*
