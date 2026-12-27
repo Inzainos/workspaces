@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-12-27 05:11 UTC (23:11 UTC-6)
+**Generado:** 2026-12-27 12:57 UTC (06:57 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -10,11 +10,11 @@
 
 | Métrica | Valor | Lectura |
 |---|---|---|
-| Fantasma | 🟡 **9.1** `▓▓░░░░░░░░` | actividad moderada |
-| Consenso de los 6 bots | WATCH (23%) | sin acuerdo suficiente para alertar |
+| Fantasma | 🟡 **8.8** `▓░░░░░░░░░` | actividad moderada |
+| Consenso de los 6 bots | NO_SIGNAL (0%) | evaluando |
 | Muro de los 5 frentes | 3/5 activos | 🚨 **BREACH** — varios dominios alterados a la vez |
 | Precursores detectados | 3 | ["SILENT_TRIGGER", "SEISMIC_CLUSTER", "TSUNAMI"] |
-| Hora de la medición | 2026-12-27 05:11 UTC | |
+| Hora de la medición | 2026-12-27 12:57 UTC | |
 
 ## 🚦 Semáforo — reglas fijas del nivel de riesgo
 
@@ -28,7 +28,7 @@
 | 🔵 AZUL | Fantasma <5 con detecciones o muros 1–2 | Seguimiento ampliado |
 | 🟢 VERDE | Fantasma <5, muro 0/5, sin firmas ≥80% | Monitoreo base |
 
-**Nivel del corte: 🟠 NARANJA** — con Fantasma 9.1, muro 3/5 (breach) y firma máxima 94%.
+**Nivel del corte: 🟠 NARANJA** — con Fantasma 8.8, muro 3/5 (breach) y firma máxima 94%.
 
 ## 📈 Operación reciente — hoy vs cómo solía estar
 
@@ -36,10 +36,10 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 9.1 | 9.7 | 9.9 | 21.4 | P54 |
+| Fantasma | 8.8 | 9.7 | 9.9 | 21.4 | P46 |
 | Muro de los 5 | 3 | 2.5 | 2.3 | 3 | P100 |
-| Silent Trigger | activo | 52% ciclos | 58% ciclos | — | — |
-| Asertividad viva | 23% | — | — | — | — |
+| Silent Trigger | activo | 52% ciclos | 59% ciclos | — | — |
+| Asertividad viva | 22% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
 
@@ -49,9 +49,9 @@
 
 | Métrica | Valor |
 |---|---:|
-| Ventanas evaluadas (viva) | 11629 |
+| Ventanas evaluadas (viva) | 11637 |
 | Ventanas con evento real (tasa base) | 97% |
-| Asertividad del sistema | 23% |
+| Asertividad del sistema | 22% |
 | **Ganancia** (sistema ÷ tasa base) | 0.23× |
 
 **Veredicto:** 🔴 SIN ganancia: alertar SIEMPRE habría rendido igual o mejor — la asertividad de arriba aún no es habilidad
@@ -69,9 +69,9 @@
 | Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
 | Tsunami / Maremoto | 70% `▓▓▓▓░` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
+| Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
 | Tsunami / Maremoto | 70% `▓▓▓▓░` | regional |
 | Enjambre Sísmico Local | 95% `▓▓▓▓▓` | regional |
-| Patrón Silent Trigger (Calma) | 90% `▓▓▓▓░` | global |
 
 ## 🎯 Firma Match — la memoria reconoce el momento actual
 
@@ -79,11 +79,11 @@
 
 | Parecido | Precedió a | Zona (nodo de la malla) | Veces vista | Suele avisar con |
 |---|---|---|---|---|
-| **94%** `▓▓▓▓▓` | SISMO_M7 | **San Andreas S** (33.9, -116.5) · nodo 18 | 6 | ~12 días |
-| **93%** `▓▓▓▓▓` | SISMO_M5 | **Ghost Puebla-Veracruz** (19.0, -97.5) · nodo 72 | 198 | ~8 días |
-| **91%** `▓▓▓▓▓` | SISMO_M6 | **GeoBat Rivera Plate Deep** (20.5, -107.5) · nodo 125 | 7 | ~9 días |
-| **91%** `▓▓▓▓▓` | SISMO_M6 | **Baja California Sur** (24.1, -110.0) · nodo 14 | 6 | ~9 días |
-| **90%** `▓▓▓▓▓` | SISMO_M5 | **GeoBat Sumatra Hidrotermal** (1.0, 98.0) · nodo 109 | 27 | ~8 días |
+| **94%** `▓▓▓▓▓` | SISMO_M5 | **GeoBat Turquía Geotermal** (38.5, 29.0) · nodo 120 | 240 | ~8 días |
+| **92%** `▓▓▓▓▓` | SISMO_M6 | **Ghost Perú-Chile** (-18.0, -72.0) · nodo 60 | 22 | ~9 días |
+| **87%** `▓▓▓▓░` | SISMO_M5 | **Ghost Iceland-Jan Mayen** (67.0, -10.0) · nodo 70 | 39 | ~8 días |
+| **85%** `▓▓▓▓░` | SISMO_M7 | **San Andreas S** (33.9, -116.5) · nodo 18 | 6 | ~12 días |
+| **85%** `▓▓▓▓░` | SISMO_M6 | **Chiapas Subducción** (14.8, -92.5) · nodo 3 | 11 | ~9 días |
 
 *SISMO_M5 / M6 / M7 = sismo de magnitud 5+, 6+ o 7+. La zona es el punto de la malla global UVG-125 donde se aprendió la firma (nombre y coordenadas lat, lon); los nodos 'Ghost' son puntos teóricos de la malla sin estación física encima.*
 
@@ -123,10 +123,10 @@
 | alfa1 | 114 | 49,001 | 0.30 `▓░░░░░` |
 | beta1 | 494 | 49,001 | 0.30 `▓░░░░░` |
 | beta2 | 467 | 21,720 | 0.30 `▓░░░░░` |
-| delta | 380 | 15,727 | 0.82 `▓▓▓░░░` |
+| delta | 380 | 15,727 | 0.84 `▓▓▓░░░` |
 | omega | 360 | 179,235 | 0.30 `▓░░░░░` |
 | padre | 2,249 | 49,001 | 0.30 `▓░░░░░` |
-| alfa2 | _en vivo · 22 ciclos · 4592 pases observados_ | — | 0.30 `▓░░░░░` |
+| alfa2 | _en vivo · 23 ciclos · 4803 pases observados_ | — | 0.30 `▓░░░░░` |
 | jupiter | _en vivo · atención colectiva_ | — | 0.30 `▓░░░░░` |
 
 ## 🎯 Asertividad — ¿qué tan bien le ha ido?
@@ -147,7 +147,7 @@
 | alfa2 | 2.9% | 2.9% | — | 0.30 |
 | beta1 | 98.1% | 36.8% | — | 0.30 |
 | beta2 | 95.1% | 13.8% | — | 0.30 |
-| delta | 94.4% | 20.9% | — | 0.82 |
+| delta | 94.4% | 21.0% | — | 0.84 |
 | jupiter | 11.3% | 11.3% | — | 0.30 |
 | omega | 99.4% | 23.3% | — | 0.30 |
 | padre | 97.4% | 30.1% | — | 0.30 |
@@ -307,8 +307,8 @@
 > El Juez es un auditor que **nunca predice**: solo registra cada aviso de los bots y, cuando se cierra la ventana de 72 horas, lo compara contra el catálogo sísmico real (USGS) y dicta sentencia. Dejar pasar un evento castiga 10 veces más que una falsa alarma — preferimos un sistema nervioso a uno dormido. **Solo la fase viva puntúa asertividad**; el resto es bitácora de entrenamiento y no se mezcla.
 
 **Operación viva (lo que cuenta):**
-- ACIERTO — avisó y el evento ocurrió: 2,617
-- FALLO — el evento ocurrió sin aviso (lo más castigado): 9,010
+- ACIERTO — avisó y el evento ocurrió: 2,618
+- FALLO — el evento ocurrió sin aviso (lo más castigado): 9,017
 - FALSO POSITIVO — avisó y no pasó nada: 2
 - PENDIENTE — ventana de 72h aún abierta: 280
 
@@ -324,9 +324,9 @@
 |---|---|---|---|
 | Versión del modelo | 2.5.0-shadow-node | — | — |
 | Asertividad viva | 22.5% | — | — |
-| Aciertos / Fallos (vivos) | 2,617 / 9,010 | — | — aciertos |
+| Aciertos / Fallos (vivos) | 2,618 / 9,017 | — | — aciertos |
 | Pendientes de auditoría | 280 | — | — |
-| Pesos de bots | alfa1 0.30, alfa2 0.30, beta1 0.30, beta2 0.30, delta 0.82, jupiter 0.30, omega 0.30, padre 0.30 | — | primera bitácora |
+| Pesos de bots | alfa1 0.30, alfa2 0.30, beta1 0.30, beta2 0.30, delta 0.84, jupiter 0.30, omega 0.30, padre 0.30 | — | primera bitácora |
 
 
 ## ✅ Aciertos y Predicciones Correctas
@@ -456,4 +456,4 @@ _... y 1513 aciertos más en los últimos 30 días_
 ---
 *Todos los datos provienen de fuentes públicas oficiales (NOAA, USGS, NASA, ESA). Nada aquí es un pronóstico oficial de protección civil: es investigación de precursores en curso.*
 
-*Ciclos totales: 344 · Sentinel Omega · Fractal Core Research*
+*Ciclos totales: 345 · Sentinel Omega · Fractal Core Research*
