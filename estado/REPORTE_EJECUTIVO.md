@@ -5,8 +5,8 @@
 **Sistema:** Sentinel Omega  
 **Versión del modelo:** 2.5.0-shadow-node  
 **Versión del reporte:** 1.0-omega  
-**Ciclo total:** 345  
-**Fecha de generación:** 2026-12-27 12:57 UTC / 2026-12-27 06:57 UTC-6  
+**Ciclo total:** 346  
+**Fecha de generación:** 2026-12-27 18:47 UTC / 2026-12-27 12:47 UTC-6  
 **Ventana analizada:** 2026-12-13 a 2026-12-27  
 **Fuentes activas:** NOAA / USGS / NASA / ESA / Tomsk / IERS / OpenWeatherMap / Yahoo Finance  
 **Estado ejecutivo del sistema:** NARANJA  
@@ -18,7 +18,7 @@
 
 ## 1. Lectura en 60 segundos
 
-**Estado actual:** Fantasma en 8.8 (actividad moderada), 3/5 frentes del Muro activos con BREACH. La memoria reconoce el momento con hasta 94% de parecido a vísperas de SISMO_M5.  
+**Estado actual:** Fantasma en 8.7 (actividad moderada), 3/5 frentes del Muro activos con BREACH. La memoria reconoce el momento con hasta 96% de parecido a vísperas de SISMO_M5.  
 **Nivel de riesgo operativo:** NARANJA porque convergencia multi-dominio (breach), firma consolidada con parecido alto.  
 **Ventana de atención sugerida:** 2027-01-01 a 2027-01-08.  
 **Acción recomendada:** REVISAR.
@@ -27,7 +27,7 @@
 
 | Indicador | Valor | Umbral | Estado | Lectura rápida |
 |---|---:|---:|---|---|
-| Fantasma | 8.8 | 30 (CRITICAL) | NARANJA | actividad moderada |
+| Fantasma | 8.7 | 30 (CRITICAL) | NARANJA | actividad moderada |
 | Consenso de bots | 0% | 60% | sin consenso | NO_SIGNAL |
 | Muro de los 5 | 3/5 | 3/5 | 🚨 BREACH | convergencia multi-dominio |
 | Precursores activos | 3 | 2 | elevado | señales individuales del escáner |
@@ -59,8 +59,8 @@ El sistema está en FASE DE CARGA: actividad por encima del fondo sin convergenc
 
 | Variable | Ciclo actual | Ciclo previo | Cambio absoluto | Cambio relativo | Lectura |
 |---|---:|---:|---:|---:|---|
-| Fantasma | 8.8 | 9.1 | -0.3 | -4% | baja |
-| Consenso | 0.00 | 0.23 | -0.23 | -100% | baja |
+| Fantasma | 8.7 | 8.8 | -0.1 | -1% | baja |
+| Consenso | 0.00 | 0.00 | +0.00 | — | estable |
 | Muro de los 5 | 3 | 3 | +0 | +0% | estable |
 | Precursores | 3 | 3 | +0 | +0% | estable |
 | Asertividad viva | 22.5% | — | — | — | acumulándose |
@@ -77,8 +77,8 @@ El sistema está CONSISTENTE con el corte previo.
 
 | Métrica | Actual | Promedio 7d | Promedio 30d | Máximo 30d | Mínimo 30d | Percentil actual |
 |---|---:|---:|---:|---:|---:|---:|
-| Fantasma | 8.8 | 9.7 | 9.7 | 21.4 | 6.6 | P54 |
-| Muro de los 5 | 3 | — | 2.3 | 3 | 1 | P100 |
+| Fantasma | 8.7 | 9.7 | 9.5 | 21.4 | 6.6 | P52 |
+| Muro de los 5 | 3 | — | 2.4 | 3 | 1 | P100 |
 | Silent Trigger | activo | — | — | — | — | — |
 | Consenso | 0% | — | — | — | — | — |
 
@@ -98,21 +98,21 @@ La ventana viene del lag histórico de las firmas coincidentes (cuánto suelen t
 
 | Prioridad | Nodo / Zona | Tipo de evento | Parecido | Veces vista | Aviso típico | Estado del nodo |
 |---|---|---|---:|---:|---|---|
-| 1 | GeoBat Turquía Geotermal (38.5, 29.0) | SISMO_M5 | 94% | 240 | ~8 días | real |
-| 2 | Ghost Perú-Chile (-18.0, -72.0) | SISMO_M6 | 92% | 22 | ~9 días | ghost |
-| 3 | Ghost Iceland-Jan Mayen (67.0, -10.0) | SISMO_M5 | 87% | 39 | ~8 días | ghost |
-| 4 | San Andreas S (33.9, -116.5) | SISMO_M7 | 85% | 6 | ~12 días | real |
-| 5 | Chiapas Subducción (14.8, -92.5) | SISMO_M6 | 85% | 11 | ~9 días | real |
+| 1 | GeoBat Turquía Geotermal (38.5, 29.0) | SISMO_M5 | 96% | 240 | ~8 días | real |
+| 2 | Ghost Perú-Chile (-18.0, -72.0) | SISMO_M6 | 94% | 22 | ~9 días | ghost |
+| 3 | Grecia Helénica (37.0, 22.0) | SISMO_M6 | 86% | 30 | ~9 días | real |
+| 4 | GeoBat Rivera Plate Deep (20.5, -107.5) | SISMO_M5 | 85% | 248 | ~8 días | real |
+| 5 | San Andreas S (33.9, -116.5) | SISMO_M7 | 85% | 6 | ~12 días | real |
 
 ### Lectura regional
 
 | Región | Nodos activos o coincidentes | Intensidad relativa | Comentario operativo |
 |---|---|---|---|
-| Turkey | 1 | ALTA | parecido máx 94% |
-| South America | 1 | ALTA | parecido máx 92% |
-| Atlantic | 1 | ALTA | parecido máx 87% |
-| California | 1 | ALTA | parecido máx 85% |
+| Turkey | 1 | ALTA | parecido máx 96% |
+| South America | 1 | ALTA | parecido máx 94% |
+| Europe | 1 | ALTA | parecido máx 86% |
 | Mexico | 1 | ALTA | parecido máx 85% |
+| California | 1 | ALTA | parecido máx 85% |
 
 ---
 
@@ -148,11 +148,11 @@ Las señales apuntan a CARGA SILENCIOSA: calma geomagnética sostenida con activ
 
 | Ranking | Firma | Evento | Nodo | Parecido | Veces vista | Lead time | Fortaleza |
 |---|---|---|---|---:|---:|---|---|
-| 1 | #2414 | SISMO_M5 | GeoBat Turquía Geotermal | 94% | 240 | ~8d | ALTA |
-| 2 | #2309 | SISMO_M6 | Ghost Perú-Chile | 92% | 22 | ~9d | MEDIA |
-| 3 | #2946 | SISMO_M5 | Ghost Iceland-Jan Mayen | 87% | 39 | ~8d | MEDIA |
-| 4 | #2766 | SISMO_M7 | San Andreas S | 85% | 6 | — | BAJA |
-| 5 | #2390 | SISMO_M6 | Chiapas Subducción | 85% | 11 | — | MEDIA |
+| 1 | #2414 | SISMO_M5 | GeoBat Turquía Geotermal | 96% | 240 | ~8d | ALTA |
+| 2 | #2309 | SISMO_M6 | Ghost Perú-Chile | 94% | 22 | ~9d | MEDIA |
+| 3 | #2477 | SISMO_M6 | Grecia Helénica | 86% | 30 | ~9d | MEDIA |
+| 4 | #2844 | SISMO_M5 | GeoBat Rivera Plate Deep | 85% | 248 | — | ALTA |
+| 5 | #2766 | SISMO_M7 | San Andreas S | 85% | 6 | — | BAJA |
 
 ### Lectura de memoria
 
@@ -180,7 +180,7 @@ La memoria reconoce un patrón ROBUSTO: al menos una firma consolidada con cient
 | beta1 | 98.1% | 99.5% | +0.5% | 0.30 | 494 | el latido Schumann — generaliza |
 | alfa2 | 2.9% | — | — | 0.30 | 0 | memoria satelital acumulándose en vivo |
 | beta2 | 95.1% | 49.9% | +48.1% | 0.30 | 467 | desgasificación — sesgo alto, en disciplina |
-| delta | 94.4% | 88.3% | +11.7% | 0.84 | 380 | humor de los mercados |
+| delta | 94.4% | 88.3% | +11.7% | 0.86 | 380 | humor de los mercados |
 | jupiter | 11.3% | — | — | 0.30 | 0 | atención colectiva sobre tormentas solares — en vivo |
 | omega | 99.4% | 99.8% | +0.2% | 0.30 | 360 | ritmo cósmico — recién mapeado, memoria creciendo |
 | padre | 97.4% | 99.5% | +0.5% | 0.30 | 2,249 | árbitro — decisión real sólida |
@@ -189,8 +189,8 @@ La memoria reconoce un patrón ROBUSTO: al menos una firma consolidada con cient
 
 | Tipo | Conteo | Variación vs ciclo previo | Impacto |
 |---|---:|---:|---|
-| Aciertos | 2,618 | — | asertividad viva |
-| Fallos | 9,017 | — | castigo asimétrico aplicado |
+| Aciertos | 2,619 | — | asertividad viva |
+| Fallos | 9,024 | — | castigo asimétrico aplicado |
 | Pendientes | 280 | — | ventanas de 72h abiertas |
 
 El patrón de fallos sugiere revisar la sensibilidad del consenso (posible sub-alerta) y el sesgo de nodos con poca memoria.
@@ -274,16 +274,16 @@ El sistema opera en estado NARANJA (pre-escalamiento). El sistema está en FASE 
 
 | Métrica | Valor |
 |---------|-------|
-| Aciertos | 13522 |
-| Fallos | 53014 |
+| Aciertos | 13523 |
+| Fallos | 52997 |
 | Tasa de acierto | 20.3% |
-| Total predicciones auditadas | 66536 |
+| Total predicciones auditadas | 66520 |
 
-- **omega**: 3976/10942 aciertos (36%)
-- **beta1**: 3216/10942 aciertos (29%)
-- **padre**: 2294/10942 aciertos (21%)
-- **alfa1**: 2144/10942 aciertos (20%)
-- **delta**: 1334/10942 aciertos (12%)
+- **omega**: 3976/10940 aciertos (36%)
+- **beta1**: 3216/10940 aciertos (29%)
+- **padre**: 2294/10940 aciertos (21%)
+- **alfa1**: 2144/10940 aciertos (20%)
+- **delta**: 1335/10940 aciertos (12%)
 
 ---
 
@@ -304,7 +304,7 @@ El sistema opera en estado NARANJA (pre-escalamiento). El sistema está en FASE 
 
 ### Checklist de publicación
 
-- [x] Datos ingestados completos (345 ciclos)
+- [x] Datos ingestados completos (346 ciclos)
 - [x] Ciclo validado
 - [x] Auditoría sincronizada
 - [x] Cálculo de percentiles actualizado
@@ -314,4 +314,4 @@ El sistema opera en estado NARANJA (pre-escalamiento). El sistema está en FASE 
 - [x] Nota metodológica incluida
 
 ---
-*Sentinel Omega · Fractal Core Research · reporte ejecutivo 1.0-omega · generado 2026-12-27 12:57 UTC*
+*Sentinel Omega · Fractal Core Research · reporte ejecutivo 1.0-omega · generado 2026-12-27 18:47 UTC*
