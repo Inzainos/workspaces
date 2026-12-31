@@ -1,6 +1,6 @@
 # 🌍 Sentinel Omega — Estado del Sistema
 
-**Generado:** 2026-12-31 19:44 UTC (13:44 UTC-6)
+**Generado:** 2026-12-31 23:47 UTC (17:47 UTC-6)
 
 > **¿Qué es esto?** Sentinel Omega es un sistema que vigila señales físicas del planeta (campo magnético solar, resonancia de la Tierra, actividad sísmica, gases volcánicos, incluso el nerviosismo de los mercados) buscando *precursores*: condiciones que en 32 años de historia han aparecido **antes** de eventos naturales fuertes. No predice con certeza — reconoce parecidos con el pasado y avisa cuando el presente se parece demasiado a los días previos a un evento. Este reporte es una foto de lo que el sistema ve ahora.
 
@@ -36,9 +36,9 @@
 
 | Métrica | Actual | Prom. 7d | Prom. 30d | Máx 30d | Percentil |
 |---|---:|---:|---:|---:|---:|
-| Fantasma | 13.1 | 11.3 | 9.6 | 14.4 | P93 |
+| Fantasma | 13.1 | 11.2 | 9.6 | 14.4 | P93 |
 | Muro de los 5 | 1 | 1.9 | 2.3 | 3 | P21 |
-| Silent Trigger | inactivo | 35% ciclos | 54% ciclos | — | — |
+| Silent Trigger | inactivo | 36% ciclos | 54% ciclos | — | — |
 | Asertividad viva | 22% | — | — | — | — |
 
 *Los promedios de 30 días combinan los ciclos conservados y el resumen diario del barrido (lo compactado no se pierde, se resume).*
