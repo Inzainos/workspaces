@@ -51,6 +51,10 @@ jobs:
       CORREO_DESTINO: ${{ secrets.CORREO_DESTINO }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Punta actual de la rama al arrancar el job, no el SHA del evento:
+          # si la corrida esperó en la cola de concurrencia, otra corrida ya publicó.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -184,6 +188,8 @@ jobs:
           git add estado/
           if ! git diff --cached --quiet; then
             git commit -m "🌍 Reporte Roy $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase origin ${{ github.ref_name }} || true
-            git push
+            # estado/ lo regenera cada corrida: ante conflicto gana lo recién generado.
+            # Sin '|| true': si el rebase falla, el error sale aquí y no en el push.
+            git pull --rebase -X theirs origin ${{ github.ref_name }}
+            git push origin HEAD:${{ github.ref_name }}
           fi
